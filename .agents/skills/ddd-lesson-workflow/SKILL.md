@@ -89,6 +89,6 @@ Podczas prowadzenia quizu w głównej rozmowie:
 ## Etap 4: Dokumentacja lekcji w tle po zakończeniu Quizu (`ddd-lesson-notes`)
 
 Natychmiast w tej samej turze, w której oceniasz odpowiedź użytkownika na **ostatnie pytanie quizu**:
-1. Uruchom w tle subagenta (`invoke_subagent`, rola: `DDD Lesson Notes Writer (MxxLyy)`), przekazując mu pełne instrukcje ze skilla [`.agents/skills/ddd-lesson-notes/SKILL.md`](../ddd-lesson-notes/SKILL.md).
+1. Uruchom w tle subagenta (`invoke_subagent`, rola: `DDD Lesson Notes Writer (MxxLyy)`), przekazując mu pełne instrukcje ze skilla [`.agents/skills/ddd-lesson-notes/SKILL.md`](../ddd-lesson-notes/SKILL.md) (po zapisaniu notatki i aktualizacji `NOTATKI_Z_KURSU_DDD.md` subagent automatycznie wykonuje `git commit` i `git push origin main` w `/home/user/Pulpit/My/DDD` zgodnie z sekcją 4 tego skilla).
 2. W prompcie dla subagenta uwzględnij **wszystkie dodatkowe pytania, wątpliwości i deep-dive'y w kodzie Pythona**, które pojawiły się podczas rozwiązywania quizu przez użytkownika, aby znalazły się w dedykowanej notatce `NOTATKA_MxxLyy_*.md` oraz w podsumowaniu w `NOTATKI_Z_KURSU_DDD.md`.
 3. W głównej rozmowie od razu podsumuj wynik quizu i zaproponuj przejście do **5 punktów kluczowych** kolejnego odcinka!

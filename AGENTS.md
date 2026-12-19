@@ -13,6 +13,8 @@ Zanim odpowiesz na pierwsze pytanie w nowej sesji, **zawsze przeczytaj plik [`NO
 
 - **Główna notatka z kursu (czytaj i aktualizuj na prośbę użytkownika):**
   - `/home/user/Pulpit/My/DDD/NOTATKI_Z_KURSU_DDD.md`
+- **Repozytorium Git z notatkami i skillami:**
+  - `/home/user/Pulpit/My/DDD` → `git@github.com:eadrwlo/ddd-dd.git` (prywatne, biała lista w `.gitignore`, lokalny config Git na konto `eadrwlo`).
 - **Mapa całego szkolenia:**
   - `/home/user/Pulpit/My/DDD/DD_DomainDrivers_mapa.png` (oraz `.pdf`)
 - **Materiały kursowe (prezentacje PDF, transkrypcje `.md`, wideo `.mp4`):**
@@ -33,7 +35,7 @@ Zanim odpowiesz na pierwsze pytanie w nowej sesji, **zawsze przeczytaj plik [`NO
   - `/home/user/Pulpit/My/DDD/python`
   - Ewolucja kodu w kursie jest zapisana w **tagach gita** (`git tag --sort=creatordate`), a własne rozwiązania użytkownika znajdują się na dedykowanych **branchach** (`parallelization-task-my-solution-with-copilot`, `parallelization-task-final-solution-by-copilot`, `simulation-task-my-solution-brute-force`, `simulation-done-dp-analysis-and-fix`).
 - **Bank wiedzy AI-first z *Blue Booka* Erica Evansa (Skill `evans-blue-book`):**
-  - `/home/user/Pulpit/My/DDD/evans-ddd-kb/` (wyeksponowany również jako skill w `.agents/skills/evans-blue-book` oraz `.claude/skills/evans-blue-book`)
+  - `/home/user/Pulpit/My/DDD/evans-ddd-kb/` (wyeksponowany również jako skill w `.agents/skills/evans-blue-book`)
   - **Zawsze używaj tego 3-warstwowego banku wiedzy zamiast czytać surowy PDF książki Evansa!** Nawiguj progresywnie: `SKILL.md` (router sygnałów i katalog) $\rightarrow$ `cards/*.md` (karty decyzyjne wzorców, heurystyk i studiów przypadków) $\rightarrow$ `source/*.md` (bezstratny tekst rozdziałów ze znacznikami stron `p. 1–359` i diagramami Mermaid).
 - **Książki referencyjne poza katalogiem DDD:**
   - `/home/user/Pulpit/Books/The Algorithm Design Manual/skienathealgorithmdesignmanual.pdf` (Steven S. Skiena)
@@ -50,7 +52,7 @@ Zanim odpowiesz na pierwsze pytanie w nowej sesji, **zawsze przeczytaj plik [`NO
      2. **5 punktów kluczowych przed obejrzeniem („Na co zwrócić uwagę”):** zwięzłe nakierowanie użytkownika na kluczowe koncepcje przed wideo (bez spoilerów do zadań!).
      3. **Przygotowanie i Review Quizu przez Subagenta W TLE (gdy użytkownik ogląda wideo!):** zaraz po podaniu 5 punktów kluczowych uruchom w tle subagenta (`invoke_subagent`, rola: `DDD Quiz Architect & Reviewer`), który ułoży i podda rygorystycznemu *Red-Teamingowi* zestaw pytań quizowych (zbalansowany rozkład liter `A/B/C/D` bez dominacji jednej litery, identyczna długość wszystkich 4 wariantów ±15% bez *length bias*, wyrafinowane pułapki architektoniczne zamiast oczywistych absurdów).
      4. **Przeprowadzenie Quizu (1 pytanie na wiadomość + Deep-Dive'y w Pythonie):** zadawaj pytania pojedynczo (zatrzymaj odpowiedź natychmiast po opcji `D`), mierz czas odpowiedzi, a na pytania dodatkowe użytkownika odpowiadaj przykładami z żywego kodu `/home/user/Pulpit/My/DDD/python`.
-     5. **Dokumentacja lekcji w tle po ostatnim pytaniu (skill `ddd-lesson-notes`):** natychmiast po zakończeniu quizu zleć subagentowi w tle utworzenie notatki `NOTATKA_MxxLyy_*.md` (z sekcją *Pigułka powtórkowa*) oraz aktualizację [`NOTATKI_Z_KURSU_DDD.md`](./NOTATKI_Z_KURSU_DDD.md).
+     5. **Dokumentacja lekcji w tle po ostatnim pytaniu (skill `ddd-lesson-notes`):** natychmiast po zakończeniu quizu zleć subagentowi w tle utworzenie notatki `NOTATKA_MxxLyy_*.md` (z sekcją *Pigułka powtórkowa*), aktualizację [`NOTATKI_Z_KURSU_DDD.md`](./NOTATKI_Z_KURSU_DDD.md) oraz automatyczny `git commit` i `git push origin main` w `/home/user/Pulpit/My/DDD`.
 2. **Tryb Asystenta Laboratoryjnego (Brak Spoilerów!):**
    - Gdy użytkownik rozwiązuje zadanie kursowe (np. szuka wymagań biznesowych za pomocą algorytmów grafowych w **M03L02** na grafie `{5: {2}, 3: {2}, 2: {1}, 4: {1}}` lub pracuje nad zadaniem symulacyjnym w **M03L03**), **NIE podawaj mu gotowego rozwiązania biznesowego ani nie zdradzaj odpowiedzi z dalszych slajdów/tagów**, dopóki sam o to wyraźnie nie poprosi!
    - Twoim zadaniem w tym trybie jest uruchamianie wskazanych przez użytkownika algorytmów na przykładowych danych, tłumaczenie jak działają czysto technicznie/matematycznie i zadawanie pytań pomocniczych, aby użytkownik sam sformułował wniosek domenowy.
@@ -62,6 +64,7 @@ Zanim odpowiesz na pierwsze pytanie w nowej sesji, **zawsze przeczytaj plik [`NO
    - Szczegółowe instrukcje tworzenia notatek znajdują się w skillu [`.agents/skills/ddd-lesson-notes/SKILL.md`](./.agents/skills/ddd-lesson-notes/SKILL.md).
    - **Zawsze zlecaj pisanie notatek z lekcji (`NOTATKA_MxxLyy_*.md`) oraz aktualizację [`NOTATKI_Z_KURSU_DDD.md`](./NOTATKI_Z_KURSU_DDD.md) subagentowi w tle (`invoke_subagent`)**, aby główna rozmowa mogła bez przestoju przejść od razu do kolejnego quizu lub kolejnej lekcji!
    - W osobnej notatce z lekcji na końcu zawsze umieszczaj sekcję **Pigułka powtórkowa (7 kluczowych pytań i odpowiedzi)** zawierającą wyłącznie pytania i poprawne odpowiedzi (bez błędnych wariantów A/B/C/D z quizu).
+   - **Automatyczny commit i push po każdej nowej notatce:** Po utworzeniu nowej notatki (np. `NOTATKA_MxxLyy_*.md`, `POWTORKA_*.md`, notatek dodatkowych jak `GRASP/*.md`) i/lub aktualizacji `NOTATKI_Z_KURSU_DDD.md`, zawsze zrób w `/home/user/Pulpit/My/DDD` szybki przegląd `git status --short`, następnie `git add -A`, `git commit -m "<zwięzły opis>"` i `git push origin main` (nigdy nie wykonuj tego w zagnieżdżonym repo `python/`).
 5. **Zasady prowadzenia quizów z lekcji (kontrola jakości przez subagenta):**
    - Wyświetlaj pytania **pojedynczo** (1 pytanie na wiadomość — kończ generowanie natychmiast po wariancie `D`) wraz z szacowanym czasem na odpowiedź (`⏱️ Szacowany czas na odpowiedź: 45 sekund`) i pomiarem czasu odpowiedzi użytkownika.
    - Zestaw pytań musi przejść review subagenta wg [`.agents/skills/ddd-lesson-workflow/SKILL.md`](./.agents/skills/ddd-lesson-workflow/SKILL.md): wszystkie 4 warianty (`A`, `B`, `C`, `D`) muszą mieć zbliżoną długość (±15%), poprawna odpowiedź nie może zdradzać się objętością ani powtarzać pod tą samą literą (każda z liter `A–D` musi wystąpić w quizie, brak 2 takich samych liter z rzędu), a wszystkie dystraktory muszą brzmieć jak poważne, wiarygodne tezy architektoniczne.

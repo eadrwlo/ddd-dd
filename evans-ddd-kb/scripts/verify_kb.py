@@ -268,7 +268,7 @@ def main():
                 errors.append(f"Card '{e['id']}' missing Source link to L3")
 
     # 4. Check skill symlinks & AGENTS.md registration
-    for rel_skill in [".agents/skills/evans-blue-book/SKILL.md", ".claude/skills/evans-blue-book/SKILL.md"]:
+    for rel_skill in [".agents/skills/evans-blue-book/SKILL.md"]:
         sp = DDD_ROOT / rel_skill
         if not sp.exists():
             errors.append(f"Skill exposure missing: {sp}")

@@ -20,9 +20,8 @@
 !/Moduł*/POWTORKA_*.md
 !/Moduł*/*.svg
 
-# Skille agentów AI (.agents i .claude, łącznie ze względnymi symlinkami do evans-ddd-kb)
+# Skille agentów AI (.agents, łącznie ze względnym symlinkiem do evans-ddd-kb)
 !/.agents/**
-!/.claude/**
 
 # Bank wiedzy Eric Evans Blue Book (skill evans-blue-book)
 !/evans-ddd-kb/**
