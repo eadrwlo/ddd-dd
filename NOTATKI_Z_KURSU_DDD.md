@@ -623,8 +623,9 @@ Przeanalizowaliśmy chronologicznie wszystkie tagi w repozytorium `/home/user/Pu
 
 ## 12. Stan repozytorium `/home/user/Pulpit/My/DDD/python`
 
-- **Aktualnie wybrany stan (`HEAD`):** tag `project-allocations-task` z lokalnie zaimplementowanym przez użytkownika rozwiązaniem zadania warsztatowego (`allocate` oraz `release` w [`smartschedule/allocation/project_allocations.py`](file:///home/user/Pulpit/My/DDD/python/smartschedule/allocation/project_allocations.py) — wszystkie 10 testów z `TestAllocationsToProject` dla alokacji i zwalniania przechodzi z `--runxfail`!).
+- **Aktualnie wybrany stan (`HEAD`):** tag `allocation-facade` (commit `aa017e4` — używany w `M09L06`; przed rozpoczęciem zadania domowego w nowej sesji przełączymy na tag `availability-task`).
 - **Moje lokalne branche z rozwiązaniami i analizą wcześniejszych zadań:**
+  - `project-allocations-task-my-solution` – moje rozwiązanie zadania z M09L02 (`allocate` oraz `release` w [`smartschedule/allocation/project_allocations.py`](file:///home/user/Pulpit/My/DDD/python/smartschedule/allocation/project_allocations.py) — wszystkie 10 testów z `TestAllocationsToProject` dla alokacji i zwalniania przechodzi z `--runxfail`!).
   - `parallelization-task-my-solution-with-copilot` – moje pierwsze podejście do zadania z M02L07 (`StageParallelization`).
   - `parallelization-task-final-solution-by-copilot` – rozbudowane podejście z jawnymi regułami (`DependencyRule`, `ResourceRule`, `FundingRule`).
   - `simulation-task-my-solution-brute-force` – moje rozwiązanie brute-force do zadania symulacyjnego z M03L03 (`simulation-task`).
