@@ -607,6 +607,18 @@ Przeanalizowaliśmy chronologicznie wszystkie tagi w repozytorium `/home/user/Pu
   5. **Łączenie klas problemów (`Policy` i `Specification`, slajdy 51–61):** zakaz wstrzykiwania serwisów do agregatu (integracja nad agregatem i przekazanie wyników do środka), `Policy` (`TimeSlotPolicy`, `ProjectsAllocations`) do zmiennej logiki/tolerancji vs `Specification` (`Demand.isSatisfiedBy`) jako predykat zapytań i kwalifikacji, oddzielenie ról prezentacyjnych (CQRS).
   6. **Most do *Blue Booka* Erica Evansa (`evans-blue-book`):** `LAYERED ARCHITECTURE [p. 52–56]`, `ENTITIES [p. 65–69]`, `VALUE OBJECTS [p. 70–74]`, `SERVICES [p. 75–78]`, `AGGREGATES [p. 89–97]`, `SPECIFICATION [p. 158–169]` oraz `STRATEGY (AKA POLICY) [p. 219–222]`.
 
+### 11.7. M09L07 – Podsumowanie podstaw i zadania praktyczne (osobna szczegółowa notatka)
+- **Pełna notatka z lekcji:** [`NOTATKA_M09L07_Podsumowanie_podstaw_i_zadania_praktyczne.md`](file:///home/user/Pulpit/My/DDD/Moduł%2009%20-%20Rywalizacja%20o%20Zasoby%20(Jednostki%20spójności%20-%20czyli%20agregaty)/NOTATKA_M09L07_Podsumowanie_podstaw_i_zadania_praktyczne.md)
+- **Powiązany kod `SmartSchedule`:** `git show availability-task:smartschedule/availability/availability_facade.py` (punkt startowy zadania domowego) oraz [`project_allocations.py`](file:///home/user/Pulpit/My/DDD/python/smartschedule/allocation/project_allocations.py)
+- **Wynik quizu:** **5/5 (100%)**
+- **Najważniejsze zagadnienia ujęte w osobnej notatce:**
+  1. **Karta podsumowania podstaw *Rywalizacji o zasoby* (slajdy 2–3):** metafory strażnika i semafora, 3 metryki (kohezja, ilość wczytywanych danych, liczba wzajemnie blokujących się komend), drivery (spójność i skalowalność), testowanie `output-based` i `indirect state-based` oraz obiekty agregatów z blokowaniem optymistycznym.
+  2. **Zadanie 1 – „portfel rodzinny” (slajdy 5–18):** brak współbieżności na prywatnym portfelu; użytkownik decyduje poza systemem i dostarcza fakty (`Wallet` jako transformata + integracja *push*, nie prawdziwy agregat); realna przestrzeń na agregat jedynie w fazie głosowania.
+  3. **Dyskusja z quizu – model obiektowy vs *over-engineering*:** brak przestrzeni na agregat nie zabrania bogatego modelu obiektowego dla ekspresji i komunikacji z biznesem, ale szlifowanie granic blokad jest *over-engineeringiem*, a metafora „strażnika” bywa myląca, gdy system nie blokuje decyzji człowieka.
+  4. **Zadanie 2 – system zarządzania dawkami leków (slajdy 20–28):** system *occasionally connected*, lekarz jako prawdziwy decydent, okno niespójności biznesowej (dni/miesiące vs milisekundy) oraz *merge'owanie* faktów i wykrywanie konfliktów przez kompensatę na wzór Gita.
+  5. **Zadanie domowe (`availability-task`, slajdy 32–39):** komendy `CREATE`, `BLOCK`, `RELEASE`, `DISABLE`, zakres od 15 minut do 2 tygodni, ruch >100 komend/s na ten sam zasób, brak wzajemnego blokowania rozłącznych okresów oraz bez użycia gotowych specjalistycznych baz.
+  6. **Most do *Blue Booka* Erica Evansa (`evans-blue-book`):** pytanie rozstrzygające o atomowość niezmienników przy współbieżności i anty-sygnały w `AGGREGATES [p. 89–97]`, spójność natychmiastowa vs ostateczna w oknie czasu `[p. 91–93]` oraz rozdzielanie granic pod kontencję `[p. 120]`.
+
 ---
 
 ## 12. Stan repozytorium `/home/user/Pulpit/My/DDD/python`
@@ -626,6 +638,6 @@ Przeanalizowaliśmy chronologicznie wszystkie tagi w repozytorium `/home/user/Pu
 ## 13. Gdzie jesteśmy teraz i co dalej? (Punkt startowy dla nowej sesji)
 
 1. **Aktualny moment w kursie:**
-   - Przerobione i utrwalone: **Moduł 03**, **Moduł 04** (oraz skonwertowane narzędzia AI z `zad 1/zad-ai/.claude` do `.agents/` dla Antigravity), **Moduł 05 (`M05L01–M05L10`)**, **cały Moduł 06 (`M06L01–M06L05`, w tym wszystkie 5 quizów zaliczone na 100%)**, **cały Moduł 07 (`M07L01–M07L08`, ukończony w 100%)**, **cały Moduł 08 (`M08L01–M08L04`, wszystkie 4 quizy zaliczone na 100%)** oraz **`M09L01` (quiz: 5/6 — 83%), `M09L02` (zadanie `ProjectAllocations` + quiz: 6/7 — 86%), `M09L03` (quiz: 5/5 — 100%), `M09L04` (quiz: 5/5 — 100%), `M09L05` (quiz: 4/5 — 80%) i `M09L06` (quiz: 6/6 — 100%) z Modułu 09**.
+   - Przerobione i utrwalone: **Moduł 03**, **Moduł 04** (oraz skonwertowane narzędzia AI z `zad 1/zad-ai/.claude` do `.agents/` dla Antigravity), **Moduł 05 (`M05L01–M05L10`)**, **cały Moduł 06 (`M06L01–M06L05`, w tym wszystkie 5 quizów zaliczone na 100%)**, **cały Moduł 07 (`M07L01–M07L08`, ukończony w 100%)**, **cały Moduł 08 (`M08L01–M08L04`, wszystkie 4 quizy zaliczone na 100%)** oraz **`M09L01` (quiz: 5/6 — 83%), `M09L02` (zadanie `ProjectAllocations` + quiz: 6/7 — 86%), `M09L03` (quiz: 5/5 — 100%), `M09L04` (quiz: 5/5 — 100%), `M09L05` (quiz: 4/5 — 80%), `M09L06` (quiz: 6/6 — 100%) i `M09L07` (quiz: 5/5 — 100%) z Modułu 09**.
 2. **Najbliższe kroki:**
-   - **Moduł 09 – Rywalizacja o Zasoby (Jednostki spójności - czyli agregaty): `M09L07` – *Podsumowanie podstaw i zadania praktyczne***
+   - **Moduł 09 – Rywalizacja o Zasoby (Jednostki spójności - czyli agregaty): Zadanie domowe `availability-task` / `M09L08` – *Zaawansowane agregaty dynamiczne***
