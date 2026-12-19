@@ -640,4 +640,5 @@ Przeanalizowaliśmy chronologicznie wszystkie tagi w repozytorium `/home/user/Pu
 1. **Aktualny moment w kursie:**
    - Przerobione i utrwalone: **Moduł 03**, **Moduł 04** (oraz skonwertowane narzędzia AI z `zad 1/zad-ai/.claude` do `.agents/` dla Antigravity), **Moduł 05 (`M05L01–M05L10`)**, **cały Moduł 06 (`M06L01–M06L05`, w tym wszystkie 5 quizów zaliczone na 100%)**, **cały Moduł 07 (`M07L01–M07L08`, ukończony w 100%)**, **cały Moduł 08 (`M08L01–M08L04`, wszystkie 4 quizy zaliczone na 100%)** oraz **`M09L01` (quiz: 5/6 — 83%), `M09L02` (zadanie `ProjectAllocations` + quiz: 6/7 — 86%), `M09L03` (quiz: 5/5 — 100%), `M09L04` (quiz: 5/5 — 100%), `M09L05` (quiz: 4/5 — 80%), `M09L06` (quiz: 6/6 — 100%) i `M09L07` (quiz: 5/5 — 100%) z Modułu 09**.
 2. **Najbliższe kroki:**
-   - **Moduł 09 – Rywalizacja o Zasoby (Jednostki spójności - czyli agregaty): Zadanie domowe `availability-task` / `M09L08` – *Zaawansowane agregaty dynamiczne***
+   - **Kolejną sesję zaczynamy od zadania domowego `availability-task` w Pythonie** (projekt i implementacja agregatu dostępności w `AvailabilityFacade` / `AvailabilityFacadeTest` — **przed obejrzeniem `M09L08`**).
+   - Następnie: **Moduł 09 – `M09L08` – *Zaawansowane agregaty dynamiczne***.
