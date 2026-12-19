@@ -595,6 +595,18 @@ Przeanalizowaliśmy chronologicznie wszystkie tagi w repozytorium `/home/user/Pu
   4. **Model domeny vs model danych w bazie (slajdy 39–46, niuans z Pytania 5 quizu):** mimo procedury startującej od komend i reguł atomowych, **nie projektujemy domeny w całkowitym oderwaniu od bazy do etapu strojenia** — jeśli model rozsmarowuje się na wiele tabel i utrudnia blokowanie/odczyt, robimy **pętlę zwrotną do modelu domeny**; doświadczony modelarz myśli o obu światach niemal równocześnie (ile blokuję i ile wczytuję).
   5. **Most do *Blue Booka* Erica Evansa (`evans-ddd-kb`):** realizm wobec kosztów mapowania RDBMS w `REPOSITORIES [p. 110, 113–114]`, atomowość granic odczytu/zapisu przez `Roota` w `AGGREGATES [p. 89–97]` oraz pragmatyzm lekkich dekoracji ORM wobec `LAYERED ARCHITECTURE [p. 52–56]`.
 
+### 11.6. M09L06 – Strategia testowania, Application Services, Domain Services, Policies i inne (osobna szczegółowa notatka)
+- **Pełna notatka z lekcji:** [`NOTATKA_M09L06_Strategia_testowania_Application_Services_Domain_Services_Policies.md`](file:///home/user/Pulpit/My/DDD/Moduł%2009%20-%20Rywalizacja%20o%20Zasoby%20(Jednostki%20spójności%20-%20czyli%20agregaty)/NOTATKA_M09L06_Strategia_testowania_Application_Services_Domain_Services_Policies.md)
+- **Powiązany kod `SmartSchedule`:** [`project_allocations.py`](file:///home/user/Pulpit/My/DDD/python/smartschedule/allocation/project_allocations.py#L26-L120) oraz `git show allocation-facade:smartschedule/allocation/allocation_facade.py`
+- **Wynik quizu:** **6/6 (100%)**
+- **Najważniejsze zagadnienia ujęte w osobnej notatce:**
+  1. **`Application Service` (`GRASP Controller`) i pragmatyzm fasad (slajdy 2–12, 22–28):** orkiestrator przypadku użycia (*load $\rightarrow$ invoke command $\rightarrow$ save*, transakcja, bezpieczeństwo, logi, zdarzenia, odświeżenie widoku) obecny zarówno przy agregatach (`AllocationFacade`), jak i transformatach (`PlanningFacade`, `PlanChosenResources`); unikanie mnożenia osobnych klas serwisów na zapas.
+  2. **`Domain Service` vs `Application Service` (slajdy 13–21):** bezstanowa logika na obiektach domenowych testowalna bez zewnętrznych zależności vs integracja modułów (np. zależność od `AvailabilityFacade` spychająca serwis do roli integracyjnej/aplikacyjnej) — ważniejszy cel projektowy niż spory definicyjne.
+  3. **Encje vs `Value Objects` (slajdy 29–41):** korzeń agregatu zawsze encją (nawet w stylu niemutowalnym), a dla wnętrza reguła kciuka: *„Załóż, że da się zbudować agregat z samych value objectów. Ewentualnie wyprowadź się z błędu”* (`AllocatedCapability`, `User.identities`).
+  4. **Strategia testowania i publikacja zdarzeń (slajdy 42–50):** `output-based` (transformaty) vs `indirect state-based` (testowanie pamięci/stanu agregatu przez wynik drugiej komendy w sekcji `when`, dopuszczalność stabilnych zapytań jak `missing_demands()`), publikacja zdarzeń ze środka agregatu lub z serwisu równoważna przy transakcyjności z **Outbox Pattern**.
+  5. **Łączenie klas problemów (`Policy` i `Specification`, slajdy 51–61):** zakaz wstrzykiwania serwisów do agregatu (integracja nad agregatem i przekazanie wyników do środka), `Policy` (`TimeSlotPolicy`, `ProjectsAllocations`) do zmiennej logiki/tolerancji vs `Specification` (`Demand.isSatisfiedBy`) jako predykat zapytań i kwalifikacji, oddzielenie ról prezentacyjnych (CQRS).
+  6. **Most do *Blue Booka* Erica Evansa (`evans-blue-book`):** `LAYERED ARCHITECTURE [p. 52–56]`, `ENTITIES [p. 65–69]`, `VALUE OBJECTS [p. 70–74]`, `SERVICES [p. 75–78]`, `AGGREGATES [p. 89–97]`, `SPECIFICATION [p. 158–169]` oraz `STRATEGY (AKA POLICY) [p. 219–222]`.
+
 ---
 
 ## 12. Stan repozytorium `/home/user/Pulpit/My/DDD/python`
@@ -614,6 +626,6 @@ Przeanalizowaliśmy chronologicznie wszystkie tagi w repozytorium `/home/user/Pu
 ## 13. Gdzie jesteśmy teraz i co dalej? (Punkt startowy dla nowej sesji)
 
 1. **Aktualny moment w kursie:**
-   - Przerobione i utrwalone: **Moduł 03**, **Moduł 04** (oraz skonwertowane narzędzia AI z `zad 1/zad-ai/.claude` do `.agents/` dla Antigravity), **Moduł 05 (`M05L01–M05L10`)**, **cały Moduł 06 (`M06L01–M06L05`, w tym wszystkie 5 quizów zaliczone na 100%)**, **cały Moduł 07 (`M07L01–M07L08`, ukończony w 100%)**, **cały Moduł 08 (`M08L01–M08L04`, wszystkie 4 quizy zaliczone na 100%)** oraz **`M09L01` (quiz: 5/6 — 83%), `M09L02` (zadanie `ProjectAllocations` + quiz: 6/7 — 86%), `M09L03` (quiz: 5/5 — 100%), `M09L04` (quiz: 5/5 — 100%) i `M09L05` (quiz: 4/5 — 80%) z Modułu 09**.
+   - Przerobione i utrwalone: **Moduł 03**, **Moduł 04** (oraz skonwertowane narzędzia AI z `zad 1/zad-ai/.claude` do `.agents/` dla Antigravity), **Moduł 05 (`M05L01–M05L10`)**, **cały Moduł 06 (`M06L01–M06L05`, w tym wszystkie 5 quizów zaliczone na 100%)**, **cały Moduł 07 (`M07L01–M07L08`, ukończony w 100%)**, **cały Moduł 08 (`M08L01–M08L04`, wszystkie 4 quizy zaliczone na 100%)** oraz **`M09L01` (quiz: 5/6 — 83%), `M09L02` (zadanie `ProjectAllocations` + quiz: 6/7 — 86%), `M09L03` (quiz: 5/5 — 100%), `M09L04` (quiz: 5/5 — 100%), `M09L05` (quiz: 4/5 — 80%) i `M09L06` (quiz: 6/6 — 100%) z Modułu 09**.
 2. **Najbliższe kroki:**
-   - **Moduł 09 – Rywalizacja o Zasoby (Jednostki spójności - czyli agregaty): `M09L06` – *Strategia testowania, Application Services, Domain Services, Policies i inne***
+   - **Moduł 09 – Rywalizacja o Zasoby (Jednostki spójności - czyli agregaty): `M09L07` – *Podsumowanie podstaw i zadania praktyczne***
