@@ -1,0 +1,33 @@
+# Domyślnie ignoruj wszystko (biała lista — chroni materiały kursu, wideo/audio/PDF i pliki robocze)
+*
+!*/
+
+# Zablokuj w całości zagnieżdżone repozytoria oraz katalog z zadaniami i PDF-ami
+/python/
+/dd-ai/
+/zadania-kodowe/
+
+# Pliki główne repozytorium i dziennik nauki
+!/.gitignore
+!/AGENTS.md
+!/NOTATKI_Z_KURSU_DDD.md
+
+# Notatki GRASP
+!/GRASP/*.md
+
+# Własne notatki z lekcji, powtórki i własne diagramy SVG w katalogach modułów (w tym przyszłych)
+!/Moduł*/NOTATKA_*.md
+!/Moduł*/POWTORKA_*.md
+!/Moduł*/*.svg
+
+# Skille agentów AI (.agents i .claude, łącznie ze względnymi symlinkami do evans-ddd-kb)
+!/.agents/**
+!/.claude/**
+
+# Bank wiedzy Eric Evans Blue Book (skill evans-blue-book)
+!/evans-ddd-kb/**
+
+# Wyklucz artefakty tymczasowe wewnątrz odblokowanych katalogów
+__pycache__/
+*.pyc
+.DS_Store

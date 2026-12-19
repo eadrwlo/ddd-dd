@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1140" viewBox="0 0 1640 1140">
+  <defs>
+    <!-- Soft Material Design elevation shadow -->
+    <filter id="mat_shadow" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#1e293b" flood-opacity="0.09"/>
+    </filter>
+    <filter id="chip_shadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#1e293b" flood-opacity="0.10"/>
+    </filter>
+    <!-- Crisp, high-visibility arrowhead -->
+    <marker id="clean_arrow" viewBox="0 0 14 14" refX="10" refY="7" markerWidth="8.5" markerHeight="8.5" orient="auto">
+      <path d="M 1 2 L 12 7 L 1 12 L 3.5 7 z" fill="#2b6773"/>
+    </marker>
+  </defs>
+
+  <!-- Clean warm Material paper background -->
+  <rect width="1640" height="1140" fill="#f6f3eb"/>
+  <rect x="24" y="24" width="1592" height="1092" rx="18" fill="none" stroke="#d6cfc0" stroke-width="1.5"/>
+
+  <!-- Header Section -->
+  <text x="820" y="72" text-anchor="middle" fill="#1e293b" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="0.8">4 PERSPEKTYWY RELACJI: ALLOCATION  →  SIMULATION</text>
+  <text x="820" y="102" text-anchor="middle" fill="#64748b" font-family="DejaVu Sans, Arial, sans-serif" font-size="16">System SmartSchedule  •  Układ poziomy (4 osie DDD), strzałki z góry na dół (kierunek wywołania i zależności)</text>
+  <line x1="500" y1="118" x2="1140" y2="118" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <rect x="130" y="142" width="250" height="28" rx="14" fill="#e2ddd1"/>
+  <text x="255" y="161" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" letter-spacing="0.6">1. KONTEKST (MODUŁ)</text>
+  <rect x="95" y="192" width="320" height="152" rx="14" fill="#ffffff" stroke="#2b6773" stroke-width="2.2" filter="url(#mat_shadow)"/>
+  <path d="M 97 206 Q 97 194 109 194 L 401 194 Q 413 194 413 206 L 413 208 L 97 208 Z" fill="#e6f0f2"/>
+  <text x="255" y="250" text-anchor="middle" fill="#1e3a42" font-family="DejaVu Serif, Georgia, serif" font-size="27" font-weight="bold">Allocation</text>
+  <text x="255" y="283" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5">Stan przypisań i braki</text>
+  <rect x="119" y="299" width="272" height="28" rx="6" fill="#f0f6f7" stroke="#2b6773" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="255" y="318" text-anchor="middle" fill="#2b6773" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">ProjectAllocations</text>
+  <line x1="255" y1="344" x2="255" y2="400" stroke="#2b6773" stroke-width="2.8"/>
+  <line x1="255" y1="452" x2="255" y2="510" stroke="#2b6773" stroke-width="2.8" marker-end="url(#clean_arrow)"/>
+  <rect x="175" y="400" width="160" height="52" rx="26" fill="#ffffff" stroke="#2b6773" stroke-width="1.6" filter="url(#chip_shadow)"/>
+  <text x="255" y="422" text-anchor="middle" fill="#1e293b" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="bold">woła API</text>
+  <text x="255" y="441" text-anchor="middle" fill="#64748b" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-style="italic">(zależy od)</text>
+  <rect x="95" y="520" width="320" height="152" rx="14" fill="#ffffff" stroke="#c85a44" stroke-width="2.2" filter="url(#mat_shadow)"/>
+  <path d="M 97 534 Q 97 522 109 522 L 401 522 Q 413 522 413 534 L 413 536 L 97 536 Z" fill="#fbeae5"/>
+  <text x="255" y="578" text-anchor="middle" fill="#7c2d1d" font-family="DejaVu Serif, Georgia, serif" font-size="27" font-weight="bold">Simulation</text>
+  <text x="255" y="611" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5">Kalkulator opłacalności</text>
+  <rect x="119" y="627" width="272" height="28" rx="6" fill="#fdf3f0" stroke="#c85a44" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="255" y="646" text-anchor="middle" fill="#b84a35" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">SimulationFacade</text>
+  <rect x="507" y="142" width="250" height="28" rx="14" fill="#e2ddd1"/>
+  <text x="632" y="161" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" letter-spacing="0.6">2. WARTOŚĆ BIZNESOWA</text>
+  <rect x="472" y="192" width="320" height="152" rx="14" fill="#ffffff" stroke="#2b6773" stroke-width="2.2" filter="url(#mat_shadow)"/>
+  <path d="M 474 206 Q 474 194 486 194 L 778 194 Q 790 194 790 206 L 790 208 L 474 208 Z" fill="#e6f0f2"/>
+  <text x="632" y="250" text-anchor="middle" fill="#1e3a42" font-family="DejaVu Serif, Georgia, serif" font-size="27" font-weight="bold">Supporting</text>
+  <text x="632" y="283" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5">Domena wspierająca</text>
+  <rect x="496" y="299" width="272" height="28" rx="6" fill="#f0f6f7" stroke="#2b6773" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="632" y="318" text-anchor="middle" fill="#2b6773" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">zwykły rejestr przypisań</text>
+  <line x1="632" y1="344" x2="632" y2="400" stroke="#2b6773" stroke-width="2.8"/>
+  <line x1="632" y1="452" x2="632" y2="510" stroke="#2b6773" stroke-width="2.8" marker-end="url(#clean_arrow)"/>
+  <rect x="552" y="400" width="160" height="52" rx="26" fill="#ffffff" stroke="#2b6773" stroke-width="1.6" filter="url(#chip_shadow)"/>
+  <text x="632" y="422" text-anchor="middle" fill="#1e293b" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="bold">korzysta z</text>
+  <text x="632" y="441" text-anchor="middle" fill="#64748b" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-style="italic">przewagi w</text>
+  <rect x="472" y="520" width="320" height="152" rx="14" fill="#ffffff" stroke="#c85a44" stroke-width="2.2" filter="url(#mat_shadow)"/>
+  <path d="M 474 534 Q 474 522 486 522 L 778 522 Q 790 522 790 534 L 790 536 L 474 536 Z" fill="#fbeae5"/>
+  <text x="632" y="578" text-anchor="middle" fill="#7c2d1d" font-family="DejaVu Serif, Georgia, serif" font-size="27" font-weight="bold">Core</text>
+  <text x="632" y="611" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5">Główna przewaga rynkowa</text>
+  <rect x="496" y="627" width="272" height="28" rx="6" fill="#fdf3f0" stroke="#c85a44" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="632" y="646" text-anchor="middle" fill="#b84a35" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">mózg optymalizacji zysku</text>
+  <rect x="883" y="142" width="250" height="28" rx="14" fill="#e2ddd1"/>
+  <text x="1008" y="161" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" letter-spacing="0.6">3. MAPA KONTEKSTÓW</text>
+  <rect x="848" y="192" width="320" height="152" rx="14" fill="#ffffff" stroke="#2b6773" stroke-width="2.2" filter="url(#mat_shadow)"/>
+  <path d="M 850 206 Q 850 194 862 194 L 1154 194 Q 1166 194 1166 206 L 1166 208 L 850 208 Z" fill="#e6f0f2"/>
+  <text x="1008" y="250" text-anchor="middle" fill="#1e3a42" font-family="DejaVu Serif, Georgia, serif" font-size="27" font-weight="bold">Downstream</text>
+  <text x="1008" y="283" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5">Klient zależny</text>
+  <rect x="872" y="299" width="272" height="28" rx="6" fill="#f0f6f7" stroke="#2b6773" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="1008" y="318" text-anchor="middle" fill="#2b6773" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">dostosowuje się do API</text>
+  <line x1="1008" y1="344" x2="1008" y2="400" stroke="#2b6773" stroke-width="2.8"/>
+  <line x1="1008" y1="452" x2="1008" y2="510" stroke="#2b6773" stroke-width="2.8" marker-end="url(#clean_arrow)"/>
+  <rect x="928" y="400" width="160" height="52" rx="26" fill="#ffffff" stroke="#2b6773" stroke-width="1.6" filter="url(#chip_shadow)"/>
+  <text x="1008" y="422" text-anchor="middle" fill="#1e293b" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="bold">tłumaczy swój</text>
+  <text x="1008" y="441" text-anchor="middle" fill="#64748b" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-style="italic">model na język</text>
+  <rect x="848" y="520" width="320" height="152" rx="14" fill="#ffffff" stroke="#c85a44" stroke-width="2.2" filter="url(#mat_shadow)"/>
+  <path d="M 850 534 Q 850 522 862 522 L 1154 522 Q 1166 522 1166 534 L 1166 536 L 850 536 Z" fill="#fbeae5"/>
+  <text x="1008" y="578" text-anchor="middle" fill="#7c2d1d" font-family="DejaVu Serif, Georgia, serif" font-size="27" font-weight="bold">Upstream</text>
+  <text x="1008" y="611" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5">Niezależny dostawca</text>
+  <rect x="872" y="627" width="272" height="28" rx="6" fill="#fdf3f0" stroke="#c85a44" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="1008" y="646" text-anchor="middle" fill="#b84a35" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">wystawia Open-Host Service</text>
+  <rect x="1260" y="142" width="250" height="28" rx="14" fill="#e2ddd1"/>
+  <text x="1385" y="161" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" letter-spacing="0.6">4. TOPOLOGIA (M05L06)</text>
+  <rect x="1225" y="192" width="320" height="152" rx="14" fill="#ffffff" stroke="#2b6773" stroke-width="2.2" filter="url(#mat_shadow)"/>
+  <path d="M 1227 206 Q 1227 194 1239 194 L 1531 194 Q 1543 194 1543 206 L 1543 208 L 1227 208 Z" fill="#e6f0f2"/>
+  <text x="1385" y="250" text-anchor="middle" fill="#1e3a42" font-family="DejaVu Serif, Georgia, serif" font-size="27" font-weight="bold">Product</text>
+  <text x="1385" y="283" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5">Domena procesowa</text>
+  <rect x="1249" y="299" width="272" height="28" rx="6" fill="#f0f6f7" stroke="#2b6773" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="1385" y="318" text-anchor="middle" fill="#2b6773" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">orkiestruje i bierze coupling</text>
+  <line x1="1385" y1="344" x2="1385" y2="400" stroke="#2b6773" stroke-width="2.8"/>
+  <line x1="1385" y1="452" x2="1385" y2="510" stroke="#2b6773" stroke-width="2.8" marker-end="url(#clean_arrow)"/>
+  <rect x="1305" y="400" width="160" height="52" rx="26" fill="#ffffff" stroke="#2b6773" stroke-width="1.6" filter="url(#chip_shadow)"/>
+  <text x="1385" y="422" text-anchor="middle" fill="#1e293b" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="bold">deleguje</text>
+  <text x="1385" y="441" text-anchor="middle" fill="#64748b" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-style="italic">zadanie do</text>
+  <rect x="1225" y="520" width="320" height="152" rx="14" fill="#ffffff" stroke="#c85a44" stroke-width="2.2" filter="url(#mat_shadow)"/>
+  <path d="M 1227 534 Q 1227 522 1239 522 L 1531 522 Q 1543 522 1543 534 L 1543 536 L 1227 536 Z" fill="#fbeae5"/>
+  <text x="1385" y="578" text-anchor="middle" fill="#7c2d1d" font-family="DejaVu Serif, Georgia, serif" font-size="27" font-weight="bold">Capability</text>
+  <text x="1385" y="611" text-anchor="middle" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5">Reużywalny klocek</text>
+  <rect x="1249" y="627" width="272" height="28" rx="6" fill="#fdf3f0" stroke="#c85a44" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="1385" y="646" text-anchor="middle" fill="#b84a35" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">nie wie nic o procesie</text>
+
+  <rect x="65" y="706" width="1510" height="392" rx="16" fill="#ede8dc" stroke="#d6cfc0" stroke-width="1.5"/>
+  <text x="820" y="746" text-anchor="middle" fill="#1e293b" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" letter-spacing="0.8">ESENCJA ARCHITEKTONICZNA — DLACZEGO TE 4 OSIE SIĘ NIE GRYZĄ?</text>
+
+  <rect x="95" y="768" width="470" height="306" rx="12" fill="#ffffff" stroke="#c85a44" stroke-width="1.8" filter="url(#mat_shadow)"/>
+  <path d="M 96 780 Q 96 769 107 769 L 553 769 Q 564 769 564 780 L 564 840 L 96 840 Z" fill="#fbeae5"/>
+  <line x1="96" y1="840" x2="564" y2="840" stroke="#c85a44" stroke-width="1" opacity="0.35"/>
+  <text x="119" y="799" fill="#c85a44" font-family="DejaVu Serif, Georgia, serif" font-size="16.5" font-weight="bold">1. Dlaczego Simulation to CORE,</text>
+  <text x="119" y="823" fill="#c85a44" font-family="DejaVu Serif, Georgia, serif" font-size="16.5" font-weight="bold">a Allocation to SUPPORTING?</text>
+  <text x="119" y="868" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">Zwykła ewidencja „kto i kiedy jest przypisany</text>
+  <text x="119" y="892" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">do projektu” (Allocation) nie daje przewagi</text>
+  <text x="119" y="916" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">rynkowej — ma to każdy Excel, Jira czy CRM.</text>
+  <text x="119" y="952" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">Przewagą konkurencyjną SmartSchedule</text>
+  <text x="119" y="976" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">(za którą płacą klienci) jest „mózg” liczący</text>
+  <text x="119" y="1000" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">opłacalność ruchów, zakupów i transferów:</text>
+  <rect x="113" y="1022" width="434" height="32" rx="7" fill="#fbeae5" stroke="#c85a44" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="330" y="1043" text-anchor="middle" fill="#c85a44" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">Simulation + Optimization = Core Domain.</text>
+  <rect x="585" y="768" width="470" height="306" rx="12" fill="#ffffff" stroke="#2b6773" stroke-width="1.8" filter="url(#mat_shadow)"/>
+  <path d="M 586 780 Q 586 769 597 769 L 1043 769 Q 1054 769 1054 780 L 1054 840 L 586 840 Z" fill="#e6f0f2"/>
+  <line x1="586" y1="840" x2="1054" y2="840" stroke="#2b6773" stroke-width="1" opacity="0.35"/>
+  <text x="609" y="799" fill="#2b6773" font-family="DejaVu Serif, Georgia, serif" font-size="16.5" font-weight="bold">2. Dlaczego Product jest DOWNSTREAM,</text>
+  <text x="609" y="823" fill="#2b6773" font-family="DejaVu Serif, Georgia, serif" font-size="16.5" font-weight="bold">a Capability jest UPSTREAM?</text>
+  <text x="609" y="868" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">W topologii z M05L06 to Product (Allocation,</text>
+  <text x="609" y="892" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">Planning, Risk) spina proces na górze, bierze</text>
+  <text x="609" y="916" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">na siebie coupling i woła klocki Capability.</text>
+  <text x="609" y="952" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">Capability (Simulation) nie wie o istnieniu</text>
+  <text x="609" y="976" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">Allocation — wystawia Open-Host Service.</text>
+  <text x="609" y="1000" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">Dlatego Allocation tłumaczy swój model na:</text>
+  <rect x="603" y="1022" width="434" height="32" rx="7" fill="#e6f0f2" stroke="#2b6773" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="820" y="1043" text-anchor="middle" fill="#2b6773" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">SimulatedProject (Core nie zależy od Supporting).</text>
+  <rect x="1075" y="768" width="470" height="306" rx="12" fill="#ffffff" stroke="#3b5978" stroke-width="1.8" filter="url(#mat_shadow)"/>
+  <path d="M 1076 780 Q 1076 769 1087 769 L 1533 769 Q 1544 769 1544 780 L 1544 840 L 1076 840 Z" fill="#e8eff7"/>
+  <line x1="1076" y1="840" x2="1544" y2="840" stroke="#3b5978" stroke-width="1" opacity="0.35"/>
+  <text x="1099" y="799" fill="#3b5978" font-family="DejaVu Serif, Georgia, serif" font-size="16.5" font-weight="bold">3. A co, gdy ważna domena (np. Core)</text>
+  <text x="1099" y="823" fill="#3b5978" font-family="DejaVu Serif, Georgia, serif" font-size="16.5" font-weight="bold">MUSI zawołać Generyka z OHS?</text>
+  <text x="1099" y="868" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">Heurystyka „Core nie powinien być Downstream”</text>
+  <text x="1099" y="892" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">chroni Core przed ZMIENNOŚCIĄ innych modeli</text>
+  <text x="1099" y="916" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">(np. czekaniem na API od zespołu Supporting).</text>
+  <text x="1099" y="952" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">Jeśli jednak Generic (np. Sorter / Availability)</text>
+  <text x="1099" y="976" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">ma BARDZO STABILNE API (OHS), to korzystanie</text>
+  <text x="1099" y="1000" fill="#334155" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5">z niego (zwłaszcza przez cienki ACL) jest:</text>
+  <rect x="1093" y="1022" width="434" height="32" rx="7" fill="#e8eff7" stroke="#3b5978" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="1310" y="1043" text-anchor="middle" fill="#3b5978" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">całkowicie bezpieczne (kryterium stabilności).</text>
+</svg>

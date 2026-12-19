@@ -1,0 +1,742 @@
+[
+  {
+    "file": "ch01-crunching-knowledge.md",
+    "page": 19,
+    "text": "All this makes the team more competent knowledge crunchers. They winnow out the extraneous. They recast the model into an ever more useful form. Because analysts and programmers are feeding into it, it is cleanly organized and abstracted, and can provide leverage for the implementation."
+  },
+  {
+    "file": "ch01-crunching-knowledge.md",
+    "page": 20,
+    "text": "Because the domain experts are feeding into it, it reflects deep knowledge of the business and those abstractions are true business principles."
+  },
+  {
+    "file": "ch02-communication-and-language.md",
+    "page": 25,
+    "text": "It is a serious problem when the language used on a project is fractured. Domain experts use their jargon while technical team members have their own language tuned for discussing the domain in terms of design. Translation blunts communication and makes knowledge crunching anemic. Yet none of these dialects can be a common language because none serves all needs."
+  },
+  {
+    "file": "ch02-communication-and-language.md",
+    "page": 25,
+    "text": "The terminology of day-to-day discussions is disconnected from the terminology embedded in the code (ultimately the most important product of a software project). Even the same person uses different language in speech and in writing, and so the most incisive expressions of the domain often emerge in a transient form that is never captured in the code or even in writing."
+  },
+  {
+    "file": "ch02-communication-and-language.md",
+    "page": 26,
+    "text": "Use the model as the backbone of a language. Commit the team to using that language relentlessly in all communication within the team and in the code. Use the same language in diagrams, writing, and, especially speech."
+  },
+  {
+    "file": "ch02-communication-and-language.md",
+    "page": 26,
+    "text": "Iron out difficulties by experimenting with alternative expressions, which reflect alternative models. Then refactor the code, renaming classes, methods and modules to conform to the new model. Resolve confusion over terms in conversation, in just the way we converge on agreed meaning of ordinary words. Domain experts object to terms or structures that are awkward or inadequate to convey domain understanding, while developers watch for ambiguity or inconsistency that will trip up design."
+  },
+  {
+    "file": "ch02-communication-and-language.md",
+    "page": 30,
+    "text": "Play with the model as you talk about the system. Describe scenarios out loud using the elements and interactions of the model, combining concepts in ways allowed by the model. Find easier ways to say what you need to say and then take those new ideas back down to the diagrams and code."
+  },
+  {
+    "file": "ch02-communication-and-language.md",
+    "page": 32,
+    "text": "The vital detail about the design is captured in the code. A well-written implementation should"
+  },
+  {
+    "file": "ch03-binding-model-and-implementation.md",
+    "page": 39,
+    "text": "If the design, or some central part of it, does not map to the conceptual domain model, that model is of little value, and the correctness of the software is suspect. At the same time, complex mappings between models and design functions are difficult to understand, and, in practice, impossible to maintain as the design changes. A deadly divide opens between analysis and design so that insight gained in each of those activities does not feed into the other."
+  },
+  {
+    "file": "ch03-binding-model-and-implementation.md",
+    "page": 39,
+    "text": "Design a portion of the software system to reflect the domain model in a very literal way, so that mapping is obvious. Revisit the model and modify it to be implemented more naturally in software. Demand a single model that serves both purposes well. Have one model and tie the implementation slavishly to it. To do this usually requires software development tools and languages that support a modeling paradigm, such as object-oriented programming."
+  },
+  {
+    "file": "ch03-binding-model-and-implementation.md",
+    "page": 39,
+    "text": "Although sometimes different models will exist to support different subsystems (see Chapter 14, Maintaining Model Integrity), sharing one set of concepts from analysis through all aspects of implementation within a given development effort, as reflected in the UBIQUITOUS LANGUAGE, gives the team leverage to solve problems using the model."
+  },
+  {
+    "file": "ch03-binding-model-and-implementation.md",
+    "page": 47,
+    "text": "When a modeler is separated from the implementation process, he or she never acquires, or quickly loses, a feel for the constraints of implementation. The basic constraint of MODEL-DRIVEN DESIGN – that the model supports an effective implementation and abstracts key insights into the domain – is half gone, and the resulting models will be impractical. Meanwhile, if the people who write the code do not feel responsible for the model, or don’t understand how to make the model work for an application, then the model has nothing to do with the software. If developers don’t realize that changing code changes the model, then their refactoring will weaken the model rather than strengthen it. Finally, the knowledge and skills of experienced designers won’t be transferred to other developers if the division of labor prevents the kind of collaboration that conveys the subtleties of coding a MODEL-DRIVEN DESIGN."
+  },
+  {
+    "file": "ch03-binding-model-and-implementation.md",
+    "page": 48,
+    "text": "Any technical person contributing to the model must spend some time touching the code, whatever primary role he or she plays on the project. Anyone responsible for changing code must learn to express a model through the code. Every developer must be involved in some level of discussion about the model and have contact with domain experts. Those who contribute in different ways must consciously engage those who touch the code in a dynamic exchange of model ideas through the UBIQUITOUS LANGUAGE."
+  },
+  {
+    "file": "ch04-isolating-the-domain.md",
+    "page": 52,
+    "text": "In an object-oriented program, UI, database and other support code often gets written directly into the business objects. Additional business logic is embedded in the behavior of UI widgets and database scripts. This happens because it is the easiest way to make things work, in the short run."
+  },
+  {
+    "file": "ch04-isolating-the-domain.md",
+    "page": 52,
+    "text": "When the domain related code is diffused through this large amount of other code, it becomes extremely difficult to see and to reason about. Superficial changes to the UI can actually change business logic. Changing business rules may require meticulous tracing of UI code, database code, or other program elements. Implementing coherent model-driven objects becomes impractical. Automated testing is awkward. With all those technologies and logic involved in each activity, a program must be kept very simple or it becomes impossible to understand."
+  },
+  {
+    "file": "ch04-isolating-the-domain.md",
+    "page": 53,
+    "text": "(aka Presentation Layer)"
+  },
+  {
+    "file": "ch04-isolating-the-domain.md",
+    "page": 53,
+    "text": "(aka Model Layer)"
+  },
+  {
+    "file": "ch04-isolating-the-domain.md",
+    "page": 53,
+    "text": "Partition a complex program into LAYERS. Develop a design within each LAYER that is cohesive and is dependent only on the layers below. Follow standard architectural patterns to provide loose coupling to the layers above. Concentrate all the code related to the domain model in one layer and isolate it from the user interface, application, and infrastructure code. The domain objects, free of the"
+  },
+  {
+    "file": "ch04-isolating-the-domain.md",
+    "page": 54,
+    "text": "responsibility of displaying themselves, storing themselves, managing application tasks, and so forth, can be focused on expressing the domain model. This allows a model to evolve rich enough and clear enough to effectively capture essential business knowledge and put it to work."
+  },
+  {
+    "file": "ch04-isolating-the-domain.md",
+    "page": 57,
+    "text": "If an unsophisticated team with a simple project decides to try a MODEL-DRIVEN DESIGN with LAYERED ARCHITECTURE, they will have a difficult learning curve. They will have to master complex new technologies and stumble through the process of learning object modeling (which is challenging even with the help of this book!). The overhead of managing infrastructure and layers makes very simple tasks take longer. Simple projects come with short time lines and modest expectations. Long before they complete the assigned task, much less demonstrate the exciting possibilities of their approach, the project will have been canceled."
+  },
+  {
+    "file": "ch04-isolating-the-domain.md",
+    "page": 57,
+    "text": "Even if they are given more time, they are likely to fail to master the techniques without expert help. And in the end, if they do surmount these challenges, they will have produced a simple system. Rich capabilities were never requested."
+  },
+  {
+    "file": "ch04-isolating-the-domain.md",
+    "page": 57,
+    "text": "Put all the business logic into the user interface. Chop the application into small functions and implement them as separate user interfaces, embedding the business rules into them. Use a relational database as a shared repository of the data. Use the most automated UI building and visual programming tools available."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 66,
+    "text": "Some objects are not defined primarily by their attributes. They represent a thread of identity that runs through time and often across distinct representations. Sometimes such an object must be matched with another object even though attributes differ. An object must be distinguished from other objects even though they might have the same attributes. Mistaken identity can lead to data corruption."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 67,
+    "text": "When an object is distinguished by its identity, rather than its attributes, make this primary to its definition in the model. Keep the class definition simple and focused on lifecycle continuity and identity. Define a means of distinguishing each object regardless of its form or history. Be alert to requirements to match by attributes. Define an operation that is guaranteed to produce a unique result for each object, possibly by attaching a symbol that is guaranteed unique. This means of identification may come from the outside, or may be an arbitrary identifier created by and for the system, but it must correspond to the identity distinctions in the model. The model must define what it means to be the same thing."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 70,
+    "text": "Tracking the identity of ENTITIES is essential, but attaching identity to other objects can hurt system performance, add analytical work, and muddle the model by making all objects look the same."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 70,
+    "text": "Software design is a constant battle with complexity. We must make distinctions so that any special handling is applied only where necessary."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 70,
+    "text": "However, if we think of this category of object as just the absence of identity, we haven’t added much to our toolbox or vocabulary. In fact, these objects have characteristics of their own, and their own significance to the model. These are the objects that describe the nature of things."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 71,
+    "text": "When you care only about the attributes of an element of the model, classify it as a VALUE OBJECT. Making it express the meaning of attributes it conveys and give it related functionality. Treat the VALUE OBJECT as immutable. Don’t give it any identity and avoid the design complexities necessary to maintain ENTITIES."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 75,
+    "text": "Some concepts from the domain aren’t natural to model as objects. Forcing then required domain functionality to be assigned as a responsibility of an ENTITY or VALUE either distorts the definition of a model based object or adds meaningless artificial objects."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 76,
+    "text": "When a significant process or transformation in the domain is not a natural responsibility of an ENTITY or VALUE OBJECT, add an operation to the model as a standalone interface declared as a SERVICE. Define the interface in terms of the language of the model and make sure the operation name is part of the UBIQUITOUS LANGUAGE. Make the SERVICE stateless."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 79,
+    "text": "Everyone uses MODULES, but few treat them as a full-fledged part of the model. Code gets broken down by all sorts of categories, from aspects of the technical architecture to developer’s work assignments. Even developers who refactor a lot, tend to content themselves with MODULES conceived early in the project."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 79,
+    "text": "It is a truism that there should be low coupling between MODULES and high cohesion within them. Explanations of coupling and cohesion tend to make them sound like technical metrics, to be judged mechanically based on the distributions of associations and interactions. Yet it isn’t just code being divided into MODULES, but concepts. There is a limit to how many things a person can think about at once (hence low coupling). Incoherent fragments of ideas are even harder to understand than an undifferentiated soup of ideas (hence high cohesion)."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 80,
+    "text": "When choosing MODULES, focus on conceptual cohesion and telling the story of the system. If this results in tight coupling between MODULES, look to see if an overlooked concept would bring the elements together in a coherent MODULE, or if a change in model concepts would disentangle them. Seek low coupling in the sense of concepts that can be understood and reasoned about independently of each other."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 80,
+    "text": "The MODULE should reflect insight into the domain. Refine the model until the concepts partition according to high-level domain concepts and the corresponding code is decoupled as well. Give the MODULES names that become part of the UBIQUITOUS LANGUAGE."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 82,
+    "text": "Unless there is a real intention to distribute code on different servers, keep all the code that implements a single conceptual object in the same MODULE, if not the same object."
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "page": 82,
+    "text": "Use packaging to separate the domain layer from other code. Otherwise, leave as much freedom as possible to the domain developers to package the domain objects in ways that support their model and design choices."
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 89,
+    "text": "It is difficult to guarantee the consistency of changes to objects in a model with complex associations. Invariants need to be maintained that apply to closely related groups of objects, not just discrete objects. Yet cautious locking schemes cause multiple users to interfere pointlessly with each other and make a system unusable."
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 91,
+    "text": "Local vs. Global Identity and Object References"
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 93,
+    "text": "Cluster the ENTITIES and VALUE OBJECTS into “AGGREGATES” and define boundaries around each. Choose one ENTITY to be the “root” of each AGGREGATE, and control all access to the objects inside the boundary through the root. Only allow references to the root to be held by external objects. Transient references to internal members can be passed out for use within a single operation only. Because the root controls access it cannot be blind-sided by changes to the internals. This makes it practical to enforce all invariants for objects in the AGGREGATE and for the AGGREGATE as a whole in any state-change."
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 99,
+    "text": "Creation of an object can be a major operation in itself, but complex assembly operations do not fit the responsibility of the created objects. Combining these responsibilities can produce ungainly designs that are hard to understand. Shifting the responsibility of directing construction to the client muddies the design of the client, breaches encapsulation of the assembled object or AGGREGATE and overly couples the client to the implementation of the created object."
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 99,
+    "text": "Shift the responsibility for creating instances of complex objects and AGGREGATES to a separate object, which may itself have no responsibility in the domain model, but is still part of the domain design. Provide an interface that encapsulates all complex assembly and that does not require the client to reference the concrete classes of the objects being instantiated. Create entire AGGREGATES as a piece, enforcing their invariants."
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 102,
+    "text": "Each operation must be atomic. You have to pass in everything needed to create a complete product in a"
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 102,
+    "text": "The FACTORY will be coupled to its arguments. If you are not careful in your selection of input"
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 107,
+    "text": "A client needs a practical means of acquiring references to preexisting domain objects. If the infrastructure makes it easy to do so, the developers of the client may add more traversable associations, muddling the model. On the other hand, they may use queries to pull the exact data they need from the database, or a few specific objects rather than navigating the modeled associations. Domain logic moves into queries and client code, and the ENTITIES and VALUE OBJECTS become mere data containers. The sheer technical complexity of applying most database access infrastructure quickly swamps the client code, leading to the dumbing-down of the domain layer and the irrelevance of the model."
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 108,
+    "text": "A subset of persistent objects must be globally accessible through a search based on object attributes. Such access is needed for the roots of AGGREGATES that are not convenient to reach by traversal. They are usually ENTITIES, sometimes VALUE OBJECTS with complex internal structure, and sometimes enumerated VALUES. Providing access to other objects muddies important distinctions. Free database queries can actually breach the encapsulation of domain objects and AGGREGATES. Exposure of technical infrastructure and database access mechanisms complicates the client and obscures the MODEL-DRIVEN DESIGN."
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 108,
+    "text": "For each type of object that needs global access, create an object that can provide the illusion of an in-memory collection of all objects of that type. Set up access through a well-known global interface. Provide methods to add and remove objects, which will encapsulate the actual insertion or removal of data in the data store. Provide methods that select objects based on some criteria, and return fully instantiated objects or collections of objects whose attribute values meet the criteria, thereby encapsulating the actual storage and query technology. Only provide repositories for AGGREGATE"
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 109,
+    "text": "roots that actually need direct access. Keep the client focused on the model, delegating all object storage and access to the REPOSITORIES."
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 111,
+    "text": "Take advantage of the decoupling from the client. You have more freedom to change the"
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 111,
+    "text": "manipulated dummy in-memory strategy."
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 114,
+    "text": "When the database is being viewed as an object store, don’t let the data model and the object model diverge far, regardless of the powers of the mapping tools. Sacrifice some richness of object relationships to keep close to the relational model. Compromise some formal relational standards, such as normalization, if it helps simplify the object mapping."
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "page": 114,
+    "text": "Processes outside the object system should not access such an object store. They could violate the invariants enforced by the objects. Also, their access will lock in the data model so that it is hard to change when the objects are refactored."
+  },
+  {
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "page": 145,
+    "text": "Many transformations of domain models and the corresponding code take the form of recognizing a concept that has been hinted at, present implicitly, and representing it with one or more explicit objects or relationships in the model."
+  },
+  {
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "page": 145,
+    "text": "Listen to the language the domain experts use. Are there terms that succinctly state something complicated? Are they correcting your word choice (perhaps diplomatically)? Does the puzzled look on their face go away with the use of a particular phrase? These are hints of a concept that might benefit the model."
+  },
+  {
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "page": 158,
+    "text": "Business rules often do not fit the responsibility of any of the obvious ENTITIES or VALUE OBJECTS, and their variety and combinations can overwhelm the basic meaning of the domain object. But moving the rules out of the domain layer is even worse, since the domain code no longer expresses the model."
+  },
+  {
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "page": 158,
+    "text": "Logic programming provides the concept of separate, combinable, rule objects called \"predicates\", but full implementation of this concept with objects is cumbersome. It is also so general that it doesn't communicate intent as much as more specialized designs."
+  },
+  {
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "page": 159,
+    "text": "Create explicit predicate-like VALUE OBJECTS for specialized purposes. A SPECIFICATION is a predicate that determines if an object does or does not satisfy some criteria."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 172,
+    "text": "If a developer must consider the implementation of a component in order to use it, the value of encapsulation is lost. If someone other than the original developer must infer the purpose of an object or operation based on its implementation, that new developer may infer a purpose that the operation or class fulfills only by chance. If that was not the intent, the code may work for the moment, but the conceptual basis of the design will have been corrupted, and the two developers will be working at cross-purposes."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 172,
+    "text": "Name classes and operations to describe their effect and purpose, without reference to the means by which they do what they promise. This relieves the client developer of the need to understand the internals. These names should conform to the UBIQUITOUS LANGUAGE so that team members can quickly infer their meaning. Write a test for a behavior before creating it, to force your thinking into client developer mode."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 175,
+    "text": "Interactions of multiple rules or compositions of calculations become extremely difficult to predict. The developer calling an operation must understand its implementation and the implementation of all its delegations in order to anticipate the result. The value of any abstraction of interfaces is limited if the developers are forced to pierce the veil. Without safely predictable abstractions, the developers must limit the combinatory explosion, placing a low ceiling on the richness of behavior that is feasible to build."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 175,
+    "text": "Place as much of the logic of the program as possible into functions, operations that return results with no observable side effects. Strictly segregate commands (resulting in modifications to observable state) into very simple operations that do not return domain information. Further control side effects by moving complex logic into VALUE OBJECTS with conceptual definitions fitting the responsibility."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 179,
+    "text": "When the side effects of operations are only defined implicitly by their implementation, designs with a lot of delegation become a tangle of cause and effect. The only way to understand a program is to trace execution through branching paths. The value of encapsulation is lost. The necessity of tracing concrete execution defeats abstraction."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 179,
+    "text": "State post-conditions of operations and invariants of classes and AGGREGATES. If ASSERTIONS cannot be coded directly in your programming language, write automated unit tests for them. Write them into documentation or diagrams where it fits the style of the project’s development process."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 179,
+    "text": "Seek models with coherent sets of concepts, which lead a developer to infer the intended ASSERTIONS, accelerating the learning curve and reducing the risk of contradictory code."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 183,
+    "text": "When elements of a model or design are embedded in a monolithic construct, their functionality gets duplicated. The external interface doesn’t say everything a client might care about. Their meaning is hard to understand, because different concepts are mixed together."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 183,
+    "text": "On the other hand, breaking classes and methods down can pointlessly complicate the client, forcing client objects to understanding how tiny pieces fit together. Worse, a concept can be lost completely. Half of a uranium atom is not uranium. And, of course, it isn’t just grain size that counts, but just where the grain runs."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 183,
+    "text": "Decompose design elements (operations, interfaces, classes, and AGGREGATES) into cohesive units, taking into consideration your intuition of the important divisions in the domain. Observe the axes of change and stability through successive refactorings and look for the underlying CONCEPTUAL CONTOURS that explain these shearing patterns. Align the model with the consistent aspects of the domain that make it viable in the first place."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 188,
+    "text": "Even within a MODULE, the difficulty of interpreting a design increases wildly as dependencies are added. This adds to mental overload, limiting the design complexity a developer can handle. Implicit concepts contribute to this load even more than explicit references."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 188,
+    "text": "Low coupling is a fundamental to object design. When you can, go all the way. Eliminate all other concepts from the picture. Then the class will be completely self-contained and can be studied and understood alone. Every such self-contained class significantly eases the burden of understanding a MODULE."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 190,
+    "text": "Most interesting objects end up doing things that can’t be characterized by primitives alone."
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "page": 190,
+    "text": "Where it fits, define an operation whose return type is the same as the type of its argument(s). If the implementer’s has state that is used in the computation, then the implementer is effectively an argument of the operation, so the argument(s) and return value should be of the same type as the implementer. Such an operation is closed under the set of instances of that type. A closed operation provides a high-level interface without introducing any dependency on other concepts."
+  },
+  {
+    "file": "ch12-relating-design-patterns.md",
+    "page": 219,
+    "text": "Domain models contain processes that are not technically motivated, but actually meaningful in the problem domain. When alternative processes must be provided, the complexity of choosing the appropriate process is combined with the complexity of the multiple processes themselves, and things get out of hand."
+  },
+  {
+    "file": "ch12-relating-design-patterns.md",
+    "page": 219,
+    "text": "Factor the varying part of a process into a separate \"strategy\" object in the model. Factor apart a rule and the behavior it governs. Implement the rule or substitutable process following the STRATEGY design pattern. Multiple versions of the strategy object represent different ways the process can be done."
+  },
+  {
+    "file": "ch12-relating-design-patterns.md",
+    "page": 223,
+    "text": "Common behavior has to be duplicated at each layer of the hierarchy, and nesting is rigid (e.g. containers can’t usually contain other containers at their own level). Clients must deal with different levels of the hierarchy through different interfaces, even though there may be no conceptual difference they care about. Recursion through the hierarchy to produce aggregate information is very complicated."
+  },
+  {
+    "file": "ch12-relating-design-patterns.md",
+    "page": 223,
+    "text": "Define an abstract type that encompasses all members of the COMPOSITE. Methods that return information are implemented on containers to return aggregate information about their contents, while “leaf” nodes implement them based on their own values. Clients deal with the abstract type and have no need to distinguish leafs from containers."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 233,
+    "text": "and implementation. The challenge is to accomplish this modularity without losing the benefits of integration, allowing different parts of the system to inter-operate to support the coordination of various"
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 233,
+    "text": "system. And it must do all this without bogging the project down. The three broad themes explored in"
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 235,
+    "text": "Total unification of the domain model for a large system will not be feasible or cost-effective."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 238,
+    "text": "Multiple models are in play on any large project. Yet, when code based on distinct models is combined, software becomes buggy, unreliable, and difficult to understand. Communication among team members becomes confused. It is often unclear what context a model should not be applied in or where new work should be focused."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 239,
+    "text": "Explicitly define the context within which a model applies. Explicitly set boundaries in terms of team organization, usage within specific parts of the application, and physical manifestations such as code bases and database schemas. Keep the model strictly consistent within these bounds, but don’t be distracted or confused by issues outside."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 242,
+    "text": "When a number of people are working in the same BOUNDED CONTEXT there is a strong tendency for the model to fragment. The bigger the team, the bigger the problem, but as few as three or four people can encounter serious problems. Yet breaking down the system into ever-smaller contexts eventually loses a valuable level of integration and coherency."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 243,
+    "text": "Institute a process of merging all code and other implementation artifacts frequently, with automated tests to flag fragmentation quickly. Relentlessly exercise the UBIQUITOUS LANGUAGE to hammer out a shared view of the model as the concepts evolve in different people’s heads."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 244,
+    "text": "People on other teams won’t be very aware of the context bounds, and unknowingly will make changes that blur the edges or complicate the interconnections. When connections must be made between different contexts, they tend to bleed into each other."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 244,
+    "text": "Identify each model in play on the project and define its BOUNDED CONTEXT. This includes the implicit models of non-object-oriented subsystems. Name each BOUNDED CONTEXT, and make the names part of the UBIQUITOUS LANGUAGE."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 244,
+    "text": "Describe the points of contact between the models, outlining explicit translation for any communication and highlighting any sharing."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 244,
+    "text": "Map the existing terrain. Take up transformations later."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 251,
+    "text": "Uncoordinated teams working on closely related applications can go racing forward for a while, but what they produce may not fit together. They can end up spending more on translation layers and retrofitting than they would have on CONTINUOUS INTEGRATION in the first place, meanwhile duplicating effort and losing the benefits of a common UBIQUITOUS LANGUAGE."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 251,
+    "text": "Designate some subset of the domain model that the two teams agree to share. Of course this includes, along with this subset of the model, the subset of code or of the database design associated with that part of the model. This explicitly shared stuff has special status, and shouldn’t be changed without consultation with the other team."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 251,
+    "text": "Integrate a functional system frequently, but somewhat less than the pace of CONTINUOUS INTEGRATION within the teams. At these integrations, run the tests of both teams."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 252,
+    "text": "The freewheeling development of the upstream team can be cramped if the downstream has veto power over changes or if procedures for requesting changes are too cumbersome. The upstream team may even be inhibited by worries of breaking the downstream system. Meanwhile, the downstream team can be helpless, at the mercy of upstream priorities."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 253,
+    "text": "Establish a clear customer/supplier relationship between the two teams. In planning sessions, make the downstream team play the customer role to the upstream team. Negotiate and budget tasks for downstream requirements so that everyone understands the commitment and schedule."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 253,
+    "text": "Jointly develop automated acceptance tests that will validate the interface they expect. Add these tests to the upstream team’s test suite to be run as part of their continuous integration. This will free the upstream team to make changes without fear of side effects downstream."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 255,
+    "text": "When two development teams have an upstream/ downstream relationship in which the upstream has no motivation to provide for the downstream team’s needs, the downstream team is helpless. Altruism may lead upstream developers into making promises, but they are unlikely to be fulfilled. Belief in those good intentions leads the downstream team to make plans based on features that will never be available. Their project will be delayed until they ultimately learn to live with what they are given. An interface tailored to the needs of the downstream team is not in the cards."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 256,
+    "text": "Eliminate the complexity of translation between BOUNDED CONTEXTS by slavishly adhering to the model of the upstream team. This cramps the style of the downstream designers. It probably is not going to be the ideal model for the application. But it is a huge reduction in complexity. Plus, you will share a UBIQUITOUS LANGUAGE with your supplier team. They are in the driver’s seat, so it is good to make communication easy for them. Altruism may be sufficient to get them to share information with you."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 257,
+    "text": "When a new system is being built that must have a large interface with another, the difficulty of relating the two models can eventually overwhelm the intent of the new model altogether, causing it to be modified to resemble the other system’s model, in an ad hoc fashion. The models of legacy systems are usually weak, and even the exception that is well developed may not fit the needs of the current project. Yet there may be a lot of value in the integration, and sometimes it is an absolute requirement."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 258,
+    "text": "Create an isolating layer to provide clients with functionality in terms of their own domain model. The layer talks to the other system through its existing interface, requiring little or no modification to the other system. Internally the layer translates in both directions as necessary between the two models."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 261,
+    "text": "Integration is always expensive, and sometimes the benefit is small."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 261,
+    "text": "Declare a BOUNDED CONTEXT to have no connection to the others at all, allowing developers to find simple specialized solutions within this small scope."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 263,
+    "text": "When a subsystem has to be integrated with many others, customizing a translator for each can bog down the team. There is more and more to maintain, and more and more to worry about when changes are made."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 263,
+    "text": "Define a protocol that gives access to your subsystem as a set of SERVICES. Open the protocol so that all who need to integrate with you can use it. Enhance and expand the protocol to handle new integration requirements, except when a single team has idiosyncratic needs. Then, use a one-off translator to augment the open protocol so that the protocol can stay simple and coherent."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 264,
+    "text": "Direct translation to and from the existing domain models may not be a good solution. Those models may be overly complex or poorly factored. They are probably undocumented. If one is used as a data interchange language, it essentially becomes frozen and cannot respond to new development needs."
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "page": 264,
+    "text": "Use a well-documented shared language that can express the necessary domain information as a common medium of communication, translating as necessary into and out of that language."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 281,
+    "text": "In designing a large system, there are so many contributing components, all complicated and all absolutely necessary to success, that the essence of the business model, the real business asset, can be obscured and neglected."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 281,
+    "text": "losing the big picture of the domain. The harsh reality is that not all parts of the design are going to be equally refined. Priorities must be set. To make the domain model an asset, the critical core of that model has to be sleek and fully leveraged to create application functionality. But scarce, highly- skilled developers tend to gravitate to technical infrastructure or neatly definable domain problems that can be understood without specialized domain knowledge. Such parts of the system seem"
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 282,
+    "text": "Boil the model down. Find the CORE DOMAIN and provide a means of easily distinguishing it from the mass of supporting model and code. Bring the most valuable and specialized concepts into sharp relief. Make the CORE small."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 282,
+    "text": "Apply top talent to the CORE DOMAIN, and recruit accordingly. Spend the effort in the CORE to find a deep model and develop a supple design – sufficient to fulfill the vision of the system. Justify investment in any other part by how it supports the distilled CORE."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 285,
+    "text": "Some parts of the model add complexity without capturing or communicating specialized knowledge. Anything extraneous makes the CORE DOMAIN harder to discern and understand. The model clogs up with details of general principles everyone knows or that belong to specialties that are not your primary focus but play a supporting role. Yet, however generic, these other elements are essential to the functioning of the system and the full expression of the model."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 285,
+    "text": "Identify cohesive subdomains that are not the motivation for your project. Factor them into general models of the GENERIC SUBDOMAINS that have no trace of your specialties, and place them in separate packages. Consider off-the-shelf solutions or published models for these subdomains."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 285,
+    "text": "Once they have been separated, give their continuing development lower priority than the CORE DOMAIN, and avoid assigning your core developers to the tasks (since they will gain little domain knowledge)."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 289,
+    "text": "While you should seldom design for reusability, you must be strict about keeping within the generic concept. Introducing industry-specific model elements will have two costs. First, you may need to expand"
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 290,
+    "text": "At the beginning of a project, the model usually doesn’t even exist, yet the need to focus its development is already there. In later stages of development there is a need for an explanation of the value of the system that does not require an in-depth study of the model. Also, the critical aspects of the domain model may span multiple BOUNDED CONTEXTS, but, by definition, these distinct models can’t be structured to show their common focus."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 290,
+    "text": "Write a short (~1 page) description of the CORE DOMAIN and the value it will bring, the “value proposition”. Ignore those aspects that do not distinguish this domain model from others. Show how the domain model serves and balances diverse interests. Keep it narrow. Write this statement early and revise it as you gain new insight."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 292,
+    "text": "Even though we may know broadly what constitutes an element of the CORE DOMAIN, we won’t come up with consistent choices from developer to developer or even from one day to the next. As we unravel the model for ourselves, we have no effective way of sharing our discoveries, or even of recording them for ourselves to aide memory. The labor of constantly sifting the model in our heads to identify the key parts is simply too hard. Significant structural changes to the code are the ideal way of identifying the core domain, but not always practical in the short-term. In fact, such major code changes are difficult to undertake without the very view we are lacking."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 292,
+    "text": "Write a very short (3-7 sparse pages) document that describes the CORE DOMAIN and the primary interactions among CORE elements."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 293,
+    "text": "Flag the elements of the CORE DOMAIN within the primary repository of the model, without particularly trying to elucidate its role. Make it effortless for a developer to know what is in or out of the CORE."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 294,
+    "text": "When a model or code change affects the Distillation Document, it requires consultation with other team members. When the change is made, it requires immediate notification of all team members, and the dissemination of a new version of the Distillation Document. Other changes can be integrated without consultation or notification, and will be encountered by other members in the course of their work."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 295,
+    "text": "The computations sometimes reach a level of complexity that begins to bloat the design. The conceptual “what” is swamped by the mechanistic “how”. A large number of methods that provide algorithms for resolving the problem obscure the methods that express the problem."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 295,
+    "text": "Partition a conceptually cohesive mechanism into a separate lightweight framework. Particularly watch for formalisms or well-documented categories of algorithms. Expose the capabilities of the framework with an INTENTION-REVEALING INTERFACE. Now the other elements of the domain focused on expressing the problem (“what”), delegating the intricacies of the solution (“how”) to the framework."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 298,
+    "text": "Elements in the model may partially serve the core and partially play supporting roles. Core elements may be tightly coupled to generic ones. The conceptual cohesion of the core may not be strong or visible. All this clutter and entanglement chokes the core. Designers can’t clearly see the most important relationships, leading to a weak design."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 298,
+    "text": "Refactor the model to separate the core concepts from supporting players (including ill-defined ones) and strengthen the cohesion of the core while reducing its coupling to other code. Factor all generic or supporting elements into other objects and place them into other packages, even if this means refactoring the model in ways that separate highly coupled elements."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 305,
+    "text": "When there is a lot of interaction between subdomains in separate packages, either many references will have to be created between packages, which defeats much of the value of the partitioning, or the interaction has to be made more indirect, which makes the model less communicative, harder to understand."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 305,
+    "text": "Identify the most fundamental conceptual elements in the model and factor them into distinct classes, abstract classes, or interfaces. Design this abstract model so that it expresses most of the interaction between significant components. Place this abstract overall model in its own package, while the specialized, detailed implementation classes are placed in their own packages defined by subdomain."
+  },
+  {
+    "file": "ch15-distillation.md",
+    "page": 306,
+    "text": "While a breakthrough to a deep model provides value anywhere it happens, it is in the CORE DOMAIN that it can change the trajectory of an entire project."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 308,
+    "text": "role in patterns that span the whole design, developers cannot see the forest for the trees. We need to be"
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 308,
+    "text": "Devise a pattern of rules or roles and relationships that will span the entire system and which allows some understanding of a part’s place in the whole even without detailed knowledge of the part’s responsibility."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 310,
+    "text": "Design free-for-alls produce systems no one can make sense of as a whole, that are very difficult to maintain. But architectures can straightjacket a project with up-front design assumptions, and take too much power away from the developers/designers of particular parts of the application. Soon, developers will dumb down the application to fit the structure, or they will subvert it and have no structure at all, bringing along the problems of uncoordinated development."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 310,
+    "text": "Let this conceptual large-scale structureevolve with the application, possibly changing to a completely different type of structure along the way. Don’t over-constrain the detailed design and model decisions that must be made with detailed knowledge."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 311,
+    "text": "structure can be found that greatly clarifies the system without forcing an unnatural constraint into model development. Since an ill-fitting structure is worse than none, it is best not to shoot for comprehensiveness, but a minimal set that solves the problems that have emerged. Less is more."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 312,
+    "text": "Software designs tend to be very abstract and hard to grasp. Developers and users alike need tangible ways to understand the system and share a view of the system as a whole."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 312,
+    "text": "When a concrete analogy to the system emerges that captures the imagination of team members and seems to lead thinking in a useful direction, adopt it as a large-scale structure. Organize the design around this metaphor and absorb it into the UBIQUITOUS LANGUAGE. The system metaphor should both facilitate communication about the system and guide development of it. This increases consistency in different parts of the system, potentially even across different BOUNDED CONTEXTS."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 313,
+    "text": "Since all metaphors are inexact, continuously reexamine the metaphor for overextension or inaptness, and be ready to drop it if it gets in the way."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 314,
+    "text": "Throughout this book, individual objects have been assigned narrow sets of related responsibilities. When each individual object has handcrafted responsibilities, there are no guidelines, no uniformity, and no ability to handle large swaths of the domain together. To give coherence to a large model, it is useful"
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 315,
+    "text": "Look at the conceptual dependencies in your model and the varying rates and sources of change of different parts of your domain. Identify the natural strata in the domain and cast them as broad abstract responsibilities. These responsibilities should tell a story of the high-level purpose and design of your system. Refactor the model so that the responsibilities of each domain object, AGGREGATE and MODULE fits neatly within the responsibility of one layer."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 329,
+    "text": "In an application in which the roles and relationships between ENTITIES varies in different situations, complexity can explode. Neither fully general models nor highly customized ones serves the user’s needs. Objects end up with references to other types to cover a variety of cases, or with attributes that are used in different ways in different situations. Or you may end up with many classes that have the same data and behavior, but just have different assembly rules."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 330,
+    "text": "Create a distinct set of objects that can be used to describe and constrain the structure and behavior of the basic model. Keep these concerns distinct as two “levels”, one very concrete, the other reflecting rules and knowledge that a user or super-user is able to customize."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 333,
+    "text": "When a variety of applications have to interoperate, all based on the same abstractions but designed independently, translations between multiple BOUNDED CONTEXTS limit integration. A shared kernel is not be feasible for teams that do not work closely together. Duplication and fragmentation raise costs of development and installation, and interoperability becomes very difficult."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 333,
+    "text": "Distill an ABSTRACT CORE of interfaces and interactions and create a framework that allows diverse implementations of those interfaces to be freely substituted. Likewise, allow any application to use those components, so long as it operates strictly through the interfaces of the ABSTRACT CORE."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 337,
+    "text": "First, it is necessary to follow the structure in new development and refactoring. To do this, the structure must be understood by the entire team. The terminology and relationships must enter the"
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 337,
+    "text": "system complexity increases and understanding deepens) the entire system has to be changed to adhere to the new structure as it changes. Obviously that is a lot of work, as the system grows."
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "page": 338,
+    "text": "Ever increasing knowledge is embedded into them and the principle axes of change have been identified and made flexible, while stable aspects have been simplified."
+  },
+  {
+    "file": "ch17-bringing-strategy-together.md",
+    "page": 345,
+    "text": "Must reach entire team"
+  },
+  {
+    "file": "ch17-bringing-strategy-together.md",
+    "page": 345,
+    "text": "Must absorb feedback"
+  },
+  {
+    "file": "ch17-bringing-strategy-together.md",
+    "page": 345,
+    "text": "Must allow evolution"
+  },
+  {
+    "file": "ch17-bringing-strategy-together.md",
+    "page": 346,
+    "text": "Must not siphon off all the best and brightest"
+  },
+  {
+    "file": "ch17-bringing-strategy-together.md",
+    "page": 346,
+    "text": "Minimalism and Humility"
+  },
+  {
+    "file": "ch17-bringing-strategy-together.md",
+    "page": 346,
+    "text": "Objects are Specialists; Developers are Generalists"
+  },
+  {
+    "file": "ch17-bringing-strategy-together.md",
+    "page": 347,
+    "text": "Don’t write frameworks for dummies to use"
+  },
+  {
+    "file": "18-conclusions-glossary-appendix.md",
+    "page": 359,
+    "text": "Problem summary."
+  },
+  {
+    "file": "18-conclusions-glossary-appendix.md",
+    "page": 359,
+    "text": "Solution summary."
+  }
+]

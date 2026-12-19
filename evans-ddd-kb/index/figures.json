@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "fig-1-1",
+    "label": "Figure 1.1",
+    "caption": "I started drawing diagrams for them as we discussed the things they wanted the software to do. I used an",
+    "page": 15,
+    "file": "ch01-crunching-knowledge.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-1-2",
+    "label": "Figure 1.2",
+    "caption": "",
+    "page": 15,
+    "file": "ch01-crunching-knowledge.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-1-3",
+    "label": "Figure 1.3",
+    "caption": "",
+    "page": 16,
+    "file": "ch01-crunching-knowledge.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-1-4",
+    "label": "Figure 1.4",
+    "caption": "",
+    "page": 16,
+    "file": "ch01-crunching-knowledge.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-1-5",
+    "label": "Figure 1.5",
+    "caption": "",
+    "page": 17,
+    "file": "ch01-crunching-knowledge.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-1-6",
+    "label": "Figure 1.6",
+    "caption": "",
+    "page": 17,
+    "file": "ch01-crunching-knowledge.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-1-7",
+    "label": "Figure 1.7",
+    "caption": "",
+    "page": 18,
+    "file": "ch01-crunching-knowledge.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-1-8",
+    "label": "Figure 1.8",
+    "caption": "",
+    "page": 21,
+    "file": "ch01-crunching-knowledge.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-1-9",
+    "label": "Figure 1.9",
+    "caption": "",
+    "page": 21,
+    "file": "ch01-crunching-knowledge.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-1-10",
+    "label": "Figure 1.10",
+    "caption": "",
+    "page": 22,
+    "file": "ch01-crunching-knowledge.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-2-1",
+    "label": "Figure 2.1",
+    "caption": "",
+    "page": 27,
+    "file": "ch02-communication-and-language.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-2-2",
+    "label": "Figure 2.2",
+    "caption": "",
+    "page": 28,
+    "file": "ch02-communication-and-language.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-2-3",
+    "label": "Figure 2.3",
+    "caption": "",
+    "page": 31,
+    "file": "ch02-communication-and-language.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-2-4",
+    "label": "Figure 2.4",
+    "caption": "",
+    "page": 35,
+    "file": "ch02-communication-and-language.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-2-5",
+    "label": "Figure 2.5",
+    "caption": "",
+    "page": 35,
+    "file": "ch02-communication-and-language.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-3-1",
+    "label": "Figure 3.1",
+    "caption": "",
+    "page": 40,
+    "file": "ch03-binding-model-and-implementation.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-3-2",
+    "label": "Figure 3.2",
+    "caption": "",
+    "page": 41,
+    "file": "ch03-binding-model-and-implementation.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-3-3",
+    "label": "Figure 3.3",
+    "caption": "",
+    "page": 43,
+    "file": "ch03-binding-model-and-implementation.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-4-1",
+    "label": "Figure 4.1",
+    "caption": "",
+    "page": 52,
+    "file": "ch04-isolating-the-domain.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-4-2",
+    "label": "Figure 4.2",
+    "caption": "",
+    "page": 54,
+    "file": "ch04-isolating-the-domain.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-4-3",
+    "label": "Figure 4.3",
+    "caption": "Constraining traversal direction of a many-to-many association effectively reduces it’s implementation to",
+    "page": 61,
+    "file": "ch05-model-expressed-in-software.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-4-4",
+    "label": "Figure 4.4",
+    "caption": "",
+    "page": 62,
+    "file": "ch05-model-expressed-in-software.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-4-5",
+    "label": "Figure 4.5",
+    "caption": "",
+    "page": 62,
+    "file": "ch05-model-expressed-in-software.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-4-6",
+    "label": "Figure 4.6",
+    "caption": "",
+    "page": 64,
+    "file": "ch05-model-expressed-in-software.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-5-1",
+    "label": "Figure 5.1",
+    "caption": "",
+    "page": 68,
+    "file": "ch05-model-expressed-in-software.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-5-2",
+    "label": "Figure 5.2",
+    "caption": "",
+    "page": 71,
+    "file": "ch05-model-expressed-in-software.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-1",
+    "label": "Figure 6.1",
+    "caption": "Lifecycle of a Domain Object",
+    "page": 88,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-6-2",
+    "label": "Figure 6.2",
+    "caption": "",
+    "page": 91,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-6-3",
+    "label": "Figure 6.3",
+    "caption": "",
+    "page": 92,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-4",
+    "label": "Figure 6.4",
+    "caption": "",
+    "page": 93,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-5",
+    "label": "Figure 6.5",
+    "caption": "",
+    "page": 97,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-6",
+    "label": "Figure 6.6",
+    "caption": "",
+    "page": 99,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-7",
+    "label": "Figure 6.7",
+    "caption": "",
+    "page": 100,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-8",
+    "label": "Figure 6.8",
+    "caption": "",
+    "page": 101,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-9",
+    "label": "Figure 6.9",
+    "caption": "",
+    "page": 101,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-10",
+    "label": "Figure 6.10",
+    "caption": "",
+    "page": 104,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-11",
+    "label": "Figure 6.11",
+    "caption": "Object mapping technologies may provide some or all of these services in the case of database",
+    "page": 104,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-12",
+    "label": "Figure 6.12",
+    "caption": "",
+    "page": 108,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-13",
+    "label": "Figure 6.13",
+    "caption": "",
+    "page": 109,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-14",
+    "label": "Figure 6.14",
+    "caption": "The specification-based query is elegant and flexible. Depending on the infrastructure available, it may be a",
+    "page": 110,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-15",
+    "label": "Figure 6.15",
+    "caption": "",
+    "page": 111,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-16",
+    "label": "Figure 6.16",
+    "caption": "",
+    "page": 113,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-6-17",
+    "label": "Figure 6.17",
+    "caption": "",
+    "page": 113,
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-7-1",
+    "label": "Figure 7.1",
+    "caption": "",
+    "page": 115,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-7-2",
+    "label": "Figure 7.2",
+    "caption": "",
+    "page": 119,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-7-3",
+    "label": "Figure 7.3",
+    "caption": "",
+    "page": 120,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-7-4",
+    "label": "Figure 7.4",
+    "caption": "",
+    "page": 121,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-7-5",
+    "label": "Figure 7.5",
+    "caption": "",
+    "page": 123,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-7-6",
+    "label": "Figure 7.6",
+    "caption": "",
+    "page": 125,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-7-7",
+    "label": "Figure 7.7",
+    "caption": "",
+    "page": 127,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-7-8",
+    "label": "Figure 7.8",
+    "caption": "",
+    "page": 128,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-7-9",
+    "label": "Figure 7.9",
+    "caption": "",
+    "page": 129,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-7-10",
+    "label": "Figure 7.10",
+    "caption": "",
+    "page": 130,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-7-11",
+    "label": "Figure 7.11",
+    "caption": "",
+    "page": 131,
+    "file": "ch07-cargo-shipping-example.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-8-2",
+    "label": "Figure 8.2",
+    "caption": "",
+    "page": 138,
+    "file": "ch08-breakthrough.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-8-3",
+    "label": "Figure 8.3",
+    "caption": "",
+    "page": 138,
+    "file": "ch08-breakthrough.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-8-4",
+    "label": "Figure 8.4",
+    "caption": "",
+    "page": 139,
+    "file": "ch08-breakthrough.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-8-5",
+    "label": "Figure 8.5",
+    "caption": "",
+    "page": 139,
+    "file": "ch08-breakthrough.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-8-6",
+    "label": "Figure 8.6",
+    "caption": "",
+    "page": 140,
+    "file": "ch08-breakthrough.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-8-7",
+    "label": "Figure 8.7",
+    "caption": "",
+    "page": 140,
+    "file": "ch08-breakthrough.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-8-8",
+    "label": "Figure 8.8",
+    "caption": "",
+    "page": 141,
+    "file": "ch08-breakthrough.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-8-9",
+    "label": "Figure 8.9",
+    "caption": "",
+    "page": 143,
+    "file": "ch08-breakthrough.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-1",
+    "label": "Figure 9.1",
+    "caption": "",
+    "page": 146,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-2",
+    "label": "Figure 9.2",
+    "caption": "",
+    "page": 147,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-9-3",
+    "label": "Figure 9.3",
+    "caption": "",
+    "page": 148,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-4",
+    "label": "Figure 9.4",
+    "caption": "",
+    "page": 149,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-5",
+    "label": "Figure 9.5",
+    "caption": "",
+    "page": 150,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-6",
+    "label": "Figure 9.6",
+    "caption": "",
+    "page": 151,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-7",
+    "label": "Figure 9.7",
+    "caption": "",
+    "page": 151,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-8",
+    "label": "Figure 9.8",
+    "caption": "",
+    "page": 152,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-9",
+    "label": "Figure 9.9",
+    "caption": "",
+    "page": 154,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-10",
+    "label": "Figure 9.10",
+    "caption": "",
+    "page": 155,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-11",
+    "label": "Figure 9.11",
+    "caption": "",
+    "page": 157,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-12",
+    "label": "Figure 9.12",
+    "caption": "",
+    "page": 159,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-13",
+    "label": "Figure 9.13",
+    "caption": "",
+    "page": 159,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-14",
+    "label": "Figure 9.14",
+    "caption": "An Implementation of SPECIFICATION for Validation",
+    "page": 160,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-9-15",
+    "label": "Figure 9.15",
+    "caption": "Interaction Between REPOSITORY and SPECIFICATION",
+    "page": 162,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-9-16",
+    "label": "Figure 9.16",
+    "caption": "Model for Warehouse Inventory",
+    "page": 166,
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-1",
+    "label": "Figure 10.1",
+    "caption": "",
+    "page": 173,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-2",
+    "label": "Figure 10.2",
+    "caption": "",
+    "page": 174,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-3",
+    "label": "Figure 10.3",
+    "caption": "",
+    "page": 176,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-4",
+    "label": "Figure 10.4",
+    "caption": "",
+    "page": 176,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-5",
+    "label": "Figure 10.5",
+    "caption": "",
+    "page": 177,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-6",
+    "label": "Figure 10.6",
+    "caption": "",
+    "page": 177,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-7",
+    "label": "Figure 10.7",
+    "caption": "",
+    "page": 178,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-8",
+    "label": "Figure 10.8",
+    "caption": "",
+    "page": 180,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-9",
+    "label": "Figure 10.9",
+    "caption": "",
+    "page": 181,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-10",
+    "label": "Figure 10.10",
+    "caption": "",
+    "page": 185,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-11",
+    "label": "Figure 10.11",
+    "caption": "",
+    "page": 186,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-12",
+    "label": "Figure 10.12",
+    "caption": "",
+    "page": 186,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-13",
+    "label": "Figure 10.13",
+    "caption": "COMPOSITE Design of SPECIFICATION",
+    "page": 195,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-14",
+    "label": "Figure 10.14",
+    "caption": "Container Specification for gasoline has been tightened",
+    "page": 198,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-15",
+    "label": "Figure 10.15",
+    "caption": "",
+    "page": 200,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-16",
+    "label": "Figure 10.16",
+    "caption": "",
+    "page": 201,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-17",
+    "label": "Figure 10.17",
+    "caption": "",
+    "page": 202,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-10-18",
+    "label": "Figure 10.18",
+    "caption": "",
+    "page": 203,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-10-19",
+    "label": "Figure 10.19",
+    "caption": "",
+    "page": 204,
+    "file": "ch10-supple-design.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-1",
+    "label": "Figure 11.1",
+    "caption": "",
+    "page": 208,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-2",
+    "label": "Figure 11.2",
+    "caption": "",
+    "page": 208,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-3",
+    "label": "Figure 11.3",
+    "caption": "This is the basic concept of “double-entry bookkeeping” – every credit has a matching debit – a well-",
+    "page": 209,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-4",
+    "label": "Figure 11.4",
+    "caption": "",
+    "page": 209,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-5",
+    "label": "Figure 11.5",
+    "caption": "",
+    "page": 210,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-6",
+    "label": "Figure 11.6",
+    "caption": "",
+    "page": 211,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-7",
+    "label": "Figure 11.7",
+    "caption": "",
+    "page": 212,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-8",
+    "label": "Figure 11.8",
+    "caption": "A posting rule is triggered by a new Entry in its “input” account. It then derives a new Entry (based on its",
+    "page": 213,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-9",
+    "label": "Figure 11.9",
+    "caption": "",
+    "page": 214,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-10",
+    "label": "Figure 11.10",
+    "caption": "",
+    "page": 215,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-11-11",
+    "label": "Figure 11.11",
+    "caption": "",
+    "page": 216,
+    "file": "ch11-applying-analysis-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-12-1",
+    "label": "Figure 12.1",
+    "caption": "",
+    "page": 220,
+    "file": "ch12-relating-design-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-12-2",
+    "label": "Figure 12.2",
+    "caption": "",
+    "page": 221,
+    "file": "ch12-relating-design-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-12-3",
+    "label": "Figure 12.3",
+    "caption": "",
+    "page": 224,
+    "file": "ch12-relating-design-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-12-4",
+    "label": "Figure 12.4",
+    "caption": "",
+    "page": 224,
+    "file": "ch12-relating-design-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-12-5",
+    "label": "Figure 12.5",
+    "caption": "",
+    "page": 225,
+    "file": "ch12-relating-design-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-12-6",
+    "label": "Figure 12.6",
+    "caption": "",
+    "page": 225,
+    "file": "ch12-relating-design-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-12-7",
+    "label": "Figure 12.7",
+    "caption": "",
+    "page": 226,
+    "file": "ch12-relating-design-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-12-8",
+    "label": "Figure 12.8",
+    "caption": "",
+    "page": 227,
+    "file": "ch12-relating-design-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-12-9",
+    "label": "Figure 12.9",
+    "caption": "",
+    "page": 228,
+    "file": "ch12-relating-design-patterns.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-1",
+    "label": "Figure 14.1",
+    "caption": "",
+    "page": 245,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-2",
+    "label": "Figure 14.2",
+    "caption": "",
+    "page": 246,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-3",
+    "label": "Figure 14.3",
+    "caption": "",
+    "page": 247,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-4",
+    "label": "Figure 14.4",
+    "caption": "",
+    "page": 247,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-5",
+    "label": "Figure 14.5",
+    "caption": "",
+    "page": 248,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-6",
+    "label": "Figure 14.6",
+    "caption": "",
+    "page": 248,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-7",
+    "label": "Figure 14.7",
+    "caption": "",
+    "page": 259,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-14-8",
+    "label": "Figure 14.8",
+    "caption": "",
+    "page": 266,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-9",
+    "label": "Figure 14.9",
+    "caption": "As the blind men want to share more information about the elephant, the value of sharing a single",
+    "page": 267,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-10",
+    "label": "Figure 14.10",
+    "caption": "",
+    "page": 267,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-11",
+    "label": "Figure 14.11",
+    "caption": "",
+    "page": 268,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-14-12",
+    "label": "Figure 14.12",
+    "caption": "",
+    "page": 272,
+    "file": "ch14-maintaining-model-integrity.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-15-1",
+    "label": "Figure 15.1",
+    "caption": "",
+    "page": 299,
+    "file": "ch15-distillation.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-15-2",
+    "label": "Figure 15.2",
+    "caption": "",
+    "page": 301,
+    "file": "ch15-distillation.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-15-3",
+    "label": "Figure 15.3",
+    "caption": "",
+    "page": 303,
+    "file": "ch15-distillation.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-1",
+    "label": "Figure 16.1",
+    "caption": "Ad hoc layering:  What are these packages about?",
+    "page": 314,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-2",
+    "label": "Figure 16.2",
+    "caption": "Basic Shipping Domain Model for Routing Cargos",
+    "page": 315,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-3",
+    "label": "Figure 16.3",
+    "caption": "Using the Model to Route a Cargo During Booking",
+    "page": 316,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-16-4",
+    "label": "Figure 16.4",
+    "caption": "",
+    "page": 317,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-5",
+    "label": "Figure 16.5",
+    "caption": "First-pass Layered Model",
+    "page": 317,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-6",
+    "label": "Figure 16.6",
+    "caption": "Refactoring the Model to Conform to New Layering Structure",
+    "page": 318,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-7",
+    "label": "Figure 16.7",
+    "caption": "Restructured and Refactored Model",
+    "page": 319,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-8",
+    "label": "Figure 16.8",
+    "caption": "A Possible Design for Routing Hazardous Cargo",
+    "page": 320,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-9",
+    "label": "Figure 16.9",
+    "caption": "",
+    "page": 320,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-10",
+    "label": "Figure 16.10",
+    "caption": "A Design for Routing Hazardous Cargo Consistent with Layering",
+    "page": 321,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-11",
+    "label": "Figure 16.11",
+    "caption": "",
+    "page": 322,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-12",
+    "label": "Figure 16.12",
+    "caption": "Conceptual Dependencies and Shearing Points in a Factory Automation System",
+    "page": 324,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-13",
+    "label": "Figure 16.13",
+    "caption": "Conceptual Dependencies and Shearing Points in an Investment Banking System",
+    "page": 325,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-14",
+    "label": "Figure 16.14",
+    "caption": "Old model, over-constrained for new requirements",
+    "page": 327,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": true
+  },
+  {
+    "id": "fig-16-15",
+    "label": "Figure 16.15",
+    "caption": "Proposed model, now under-constrained",
+    "page": 328,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-16",
+    "label": "Figure 16.16",
+    "caption": "Type object allows requirements to be met.",
+    "page": 329,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-17",
+    "label": "Figure 16.17",
+    "caption": "",
+    "page": 334,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  },
+  {
+    "id": "fig-16-18",
+    "label": "Figure 16.18",
+    "caption": "",
+    "page": 335,
+    "file": "ch16-large-scale-structure.md",
+    "has_mermaid": false
+  }
+]

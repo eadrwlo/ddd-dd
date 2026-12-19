@@ -1,0 +1,3006 @@
+[
+  {
+    "file": "00-frontmatter.md",
+    "title": "Front Matter, Table of Contents & Preface",
+    "part": null,
+    "start_page": 1,
+    "end_page": 11,
+    "lines": 289,
+    "words": 3996,
+    "figures_count": 0,
+    "headings": [
+      {
+        "level": 1,
+        "title": "Table of Contents",
+        "slug": "table-of-contents",
+        "page": 3,
+        "file": "00-frontmatter.md",
+        "line": 31
+      },
+      {
+        "level": 1,
+        "title": "Acknowledgements",
+        "slug": "acknowledgements",
+        "page": 6,
+        "file": "00-frontmatter.md",
+        "line": 149
+      },
+      {
+        "level": 1,
+        "title": "Preface",
+        "slug": "preface",
+        "page": 7,
+        "file": "00-frontmatter.md",
+        "line": 171
+      },
+      {
+        "level": 3,
+        "title": "Contrasting Three Projects",
+        "slug": "contrasting-three-projects",
+        "page": 7,
+        "file": "00-frontmatter.md",
+        "line": 179
+      },
+      {
+        "level": 3,
+        "title": "Design vs. Development Process",
+        "slug": "design-vs-development-process",
+        "page": 8,
+        "file": "00-frontmatter.md",
+        "line": 207
+      },
+      {
+        "level": 3,
+        "title": "The Structure of This Book",
+        "slug": "the-structure-of-this-book",
+        "page": 9,
+        "file": "00-frontmatter.md",
+        "line": 239
+      },
+      {
+        "level": 3,
+        "title": "Who This Book is Written For",
+        "slug": "who-this-book-is-written-for",
+        "page": 10,
+        "file": "00-frontmatter.md",
+        "line": 263
+      }
+    ]
+  },
+  {
+    "file": "ch01-crunching-knowledge.md",
+    "title": "Chapter 1: Crunching Knowledge",
+    "part": "Part I: Putting the Domain Model to Work",
+    "start_page": 12,
+    "end_page": 23,
+    "lines": 377,
+    "words": 5438,
+    "figures_count": 10,
+    "headings": [
+      {
+        "level": 1,
+        "title": "Part I. Putting the Domain Model to Work",
+        "slug": "part-i-putting-the-domain-model-to-work",
+        "page": 12,
+        "file": "ch01-crunching-knowledge.md",
+        "line": 6
+      },
+      {
+        "level": 3,
+        "title": "The Utility of a Model in Domain-Driven Design",
+        "slug": "the-utility-of-a-model-in-domain-driven-design",
+        "page": 13,
+        "file": "ch01-crunching-knowledge.md",
+        "line": 22
+      },
+      {
+        "level": 3,
+        "title": "The Centrality of Domain Functionality",
+        "slug": "the-centrality-of-domain-functionality",
+        "page": 13,
+        "file": "ch01-crunching-knowledge.md",
+        "line": 36
+      },
+      {
+        "level": 1,
+        "title": "1. Crunching Knowledge",
+        "slug": "1-crunching-knowledge",
+        "page": 15,
+        "file": "ch01-crunching-knowledge.md",
+        "line": 62
+      },
+      {
+        "level": 3,
+        "title": "Why It Worked",
+        "slug": "why-it-worked",
+        "page": 18,
+        "file": "ch01-crunching-knowledge.md",
+        "line": 207
+      },
+      {
+        "level": 3,
+        "title": "Continuous Learning",
+        "slug": "continuous-learning",
+        "page": 20,
+        "file": "ch01-crunching-knowledge.md",
+        "line": 247
+      },
+      {
+        "level": 3,
+        "title": "Knowledge Rich Design",
+        "slug": "knowledge-rich-design",
+        "page": 20,
+        "file": "ch01-crunching-knowledge.md",
+        "line": 263
+      },
+      {
+        "level": 3,
+        "title": "Example: Extracting a Hidden Concept",
+        "slug": "example-extracting-a-hidden-concept",
+        "page": 21,
+        "file": "ch01-crunching-knowledge.md",
+        "line": 271
+      },
+      {
+        "level": 3,
+        "title": "The new Overbooking Policy class contains this method:",
+        "slug": "the-new-overbooking-policy-class-contains-this-method",
+        "page": 22,
+        "file": "ch01-crunching-knowledge.md",
+        "line": 349
+      },
+      {
+        "level": 3,
+        "title": "Deep Models",
+        "slug": "deep-models",
+        "page": 23,
+        "file": "ch01-crunching-knowledge.md",
+        "line": 367
+      }
+    ]
+  },
+  {
+    "file": "ch02-communication-and-language.md",
+    "title": "Chapter 2: Communication and the Use of Language",
+    "part": "Part I: Putting the Domain Model to Work",
+    "start_page": 24,
+    "end_page": 36,
+    "lines": 338,
+    "words": 5954,
+    "figures_count": 5,
+    "headings": [
+      {
+        "level": 1,
+        "title": "2. Communication and the Use of Language",
+        "slug": "2-communication-and-the-use-of-language",
+        "page": 24,
+        "file": "ch02-communication-and-language.md",
+        "line": 6
+      },
+      {
+        "level": 2,
+        "title": "UBIQUITOUS LANGUAGE",
+        "slug": "ubiquitous-language",
+        "page": 25,
+        "file": "ch02-communication-and-language.md",
+        "line": 16
+      },
+      {
+        "level": 3,
+        "title": "Example Dialogs: Working out a Commercial Shipping Cargo Router",
+        "slug": "example-dialogs-working-out-a-commercial-shipping-cargo-router",
+        "page": 27,
+        "file": "ch02-communication-and-language.md",
+        "line": 68
+      },
+      {
+        "level": 3,
+        "title": "Scenario 1: Minimal abstraction of the domain",
+        "slug": "scenario-1-minimal-abstraction-of-the-domain",
+        "page": 27,
+        "file": "ch02-communication-and-language.md",
+        "line": 72
+      },
+      {
+        "level": 3,
+        "title": "Or…",
+        "slug": "or",
+        "page": 28,
+        "file": "ch02-communication-and-language.md",
+        "line": 114
+      },
+      {
+        "level": 3,
+        "title": "Scenario 2: Domain model enriched to support discussion",
+        "slug": "scenario-2-domain-model-enriched-to-support-discussion",
+        "page": 28,
+        "file": "ch02-communication-and-language.md",
+        "line": 116
+      },
+      {
+        "level": 3,
+        "title": "Modeling Out Loud",
+        "slug": "modeling-out-loud",
+        "page": 29,
+        "file": "ch02-communication-and-language.md",
+        "line": 162
+      },
+      {
+        "level": 3,
+        "title": "One Team, One Language",
+        "slug": "one-team-one-language",
+        "page": 30,
+        "file": "ch02-communication-and-language.md",
+        "line": 190
+      },
+      {
+        "level": 2,
+        "title": "Documents and Diagrams",
+        "slug": "documents-and-diagrams",
+        "page": 31,
+        "file": "ch02-communication-and-language.md",
+        "line": 222
+      },
+      {
+        "level": 3,
+        "title": "Written Design Documents",
+        "slug": "written-design-documents",
+        "page": 32,
+        "file": "ch02-communication-and-language.md",
+        "line": 250
+      },
+      {
+        "level": 3,
+        "title": "Explanatory Models",
+        "slug": "explanatory-models",
+        "page": 34,
+        "file": "ch02-communication-and-language.md",
+        "line": 292
+      },
+      {
+        "level": 3,
+        "title": "Example: Shipping Operations and Routes",
+        "slug": "example-shipping-operations-and-routes",
+        "page": 34,
+        "file": "ch02-communication-and-language.md",
+        "line": 304
+      }
+    ]
+  },
+  {
+    "file": "ch03-binding-model-and-implementation.md",
+    "title": "Chapter 3: Binding Model and Implementation",
+    "part": "Part I: Putting the Domain Model to Work",
+    "start_page": 37,
+    "end_page": 48,
+    "lines": 353,
+    "words": 5140,
+    "figures_count": 3,
+    "headings": [
+      {
+        "level": 1,
+        "title": "3. Binding Model and Implementation",
+        "slug": "3-binding-model-and-implementation",
+        "page": 37,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 6
+      },
+      {
+        "level": 2,
+        "title": "MODEL-DRIVEN DESIGN",
+        "slug": "model-driven-design",
+        "page": 38,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 26
+      },
+      {
+        "level": 3,
+        "title": "Modeling Paradigms and Tool Support",
+        "slug": "modeling-paradigms-and-tool-support",
+        "page": 40,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 66
+      },
+      {
+        "level": 3,
+        "title": "Example: From Procedural to Model-Driven",
+        "slug": "example-from-procedural-to-model-driven",
+        "page": 41,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 88
+      },
+      {
+        "level": 3,
+        "title": "A Mechanistic Design",
+        "slug": "a-mechanistic-design",
+        "page": 42,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 115
+      },
+      {
+        "level": 3,
+        "title": "A MODEL-DRIVEN DESIGN",
+        "slug": "a-model-driven-design",
+        "page": 43,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 180
+      },
+      {
+        "level": 3,
+        "title": "method on Net takes its own rules and it’s Bus’s rules.",
+        "slug": "method-on-net-takes-its-own-rules-and-its-buss-rules",
+        "page": 43,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 200
+      },
+      {
+        "level": 3,
+        "title": "Service Responsibility",
+        "slug": "service-responsibility",
+        "page": 44,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 229
+      },
+      {
+        "level": 3,
+        "title": "Class Responsibility",
+        "slug": "class-responsibility",
+        "page": 44,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 237
+      },
+      {
+        "level": 2,
+        "title": "Letting the Bones Show; Why Models Matter to Users",
+        "slug": "letting-the-bones-show-why-models-matter-to-users",
+        "page": 45,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 299
+      },
+      {
+        "level": 2,
+        "title": "HANDS-ON MODELERS",
+        "slug": "hands-on-modelers",
+        "page": 47,
+        "file": "ch03-binding-model-and-implementation.md",
+        "line": 319
+      }
+    ]
+  },
+  {
+    "file": "ch04-isolating-the-domain.md",
+    "title": "Chapter 4: Isolating the Domain",
+    "part": "Part II: Building Blocks of a Model-Driven Design",
+    "start_page": 49,
+    "end_page": 59,
+    "lines": 277,
+    "words": 4269,
+    "figures_count": 2,
+    "headings": [
+      {
+        "level": 1,
+        "title": "Part II. Building Blocks of a Model-Driven DesignDesign",
+        "slug": "part-ii-building-blocks-of-a-model-driven-designdesign",
+        "page": 49,
+        "file": "ch04-isolating-the-domain.md",
+        "line": 6
+      },
+      {
+        "level": 3,
+        "title": "Navigation Map of the Language of MODEL-DRIVEN DESIGN",
+        "slug": "navigation-map-of-the-language-of-model-driven-design",
+        "page": 50,
+        "file": "ch04-isolating-the-domain.md",
+        "line": 24
+      },
+      {
+        "level": 1,
+        "title": "4. Isolating the Domain",
+        "slug": "4-isolating-the-domain",
+        "page": 51,
+        "file": "ch04-isolating-the-domain.md",
+        "line": 54
+      },
+      {
+        "level": 2,
+        "title": "LAYERED ARCHITECTURE",
+        "slug": "layered-architecture",
+        "page": 52,
+        "file": "ch04-isolating-the-domain.md",
+        "line": 62
+      },
+      {
+        "level": 3,
+        "title": "Example: Partitioning Online Banking Functionality into Layers",
+        "slug": "example-partitioning-online-banking-functionality-into-layers",
+        "page": 54,
+        "file": "ch04-isolating-the-domain.md",
+        "line": 118
+      },
+      {
+        "level": 3,
+        "title": "Relating the Layers",
+        "slug": "relating-the-layers",
+        "page": 55,
+        "file": "ch04-isolating-the-domain.md",
+        "line": 153
+      },
+      {
+        "level": 3,
+        "title": "Architectural Frameworks",
+        "slug": "architectural-frameworks",
+        "page": 55,
+        "file": "ch04-isolating-the-domain.md",
+        "line": 169
+      },
+      {
+        "level": 2,
+        "title": "The Domain Layer is Where the Model Lives",
+        "slug": "the-domain-layer-is-where-the-model-lives",
+        "page": 56,
+        "file": "ch04-isolating-the-domain.md",
+        "line": 181
+      },
+      {
+        "level": 2,
+        "title": "SMART UI ANTI-PATTERN",
+        "slug": "smart-ui-anti-pattern",
+        "page": 57,
+        "file": "ch04-isolating-the-domain.md",
+        "line": 191
+      },
+      {
+        "level": 3,
+        "title": "Other Kinds of Isolation",
+        "slug": "other-kinds-of-isolation",
+        "page": 58,
+        "file": "ch04-isolating-the-domain.md",
+        "line": 271
+      }
+    ]
+  },
+  {
+    "file": "ch05-model-expressed-in-software.md",
+    "title": "Chapter 5: A Model Expressed in Software",
+    "part": "Part II: Building Blocks of a Model-Driven Design",
+    "start_page": 60,
+    "end_page": 87,
+    "lines": 782,
+    "words": 13312,
+    "figures_count": 6,
+    "headings": [
+      {
+        "level": 1,
+        "title": "5. A Model Expressed in Software",
+        "slug": "5-a-model-expressed-in-software",
+        "page": 60,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 6
+      },
+      {
+        "level": 2,
+        "title": "Associations",
+        "slug": "associations",
+        "page": 61,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 28
+      },
+      {
+        "level": 3,
+        "title": "Example: Associations in a Brokerage Account",
+        "slug": "example-associations-in-a-brokerage-account",
+        "page": 62,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 83
+      },
+      {
+        "level": 3,
+        "title": "One Java implementation of Brokerage Account in this model would be",
+        "slug": "one-java-implementation-of-brokerage-account-in-this-model-would-be",
+        "page": 62,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 95
+      },
+      {
+        "level": 2,
+        "title": "ENTITIES (AKA REFERENCE OBJECTS)",
+        "slug": "entities-aka-reference-objects",
+        "page": 65,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 200
+      },
+      {
+        "level": 3,
+        "title": "Modeling ENTITIES",
+        "slug": "modeling-entities",
+        "page": 67,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 258
+      },
+      {
+        "level": 3,
+        "title": "Customer.",
+        "slug": "customer",
+        "page": 68,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 282
+      },
+      {
+        "level": 3,
+        "title": "Designing the Identity Operation",
+        "slug": "designing-the-identity-operation",
+        "page": 68,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 288
+      },
+      {
+        "level": 2,
+        "title": "VALUE OBJECTS",
+        "slug": "value-objects",
+        "page": 70,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 314
+      },
+      {
+        "level": 3,
+        "title": "Is “Address” a VALUE OBJECT? Who’s asking?",
+        "slug": "is-address-a-value-object-whos-asking",
+        "page": 72,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 369
+      },
+      {
+        "level": 3,
+        "title": "Designing VALUE OBJECTS",
+        "slug": "designing-value-objects",
+        "page": 72,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 379
+      },
+      {
+        "level": 3,
+        "title": "Special Cases: When to Allow Mutability",
+        "slug": "special-cases-when-to-allow-mutability",
+        "page": 73,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 409
+      },
+      {
+        "level": 3,
+        "title": "Example: Tuning a database with VALUE OBJECTS",
+        "slug": "example-tuning-a-database-with-value-objects",
+        "page": 73,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 435
+      },
+      {
+        "level": 3,
+        "title": "Designing associations that involve VALUE OBJECTS",
+        "slug": "designing-associations-that-involve-value-objects",
+        "page": 74,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 449
+      },
+      {
+        "level": 2,
+        "title": "SERVICES",
+        "slug": "services",
+        "page": 75,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 457
+      },
+      {
+        "level": 3,
+        "title": "SERVICES and the Isolated Domain Layer",
+        "slug": "services-and-the-isolated-domain-layer",
+        "page": 76,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 501
+      },
+      {
+        "level": 3,
+        "title": "Granularity",
+        "slug": "granularity",
+        "page": 77,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 527
+      },
+      {
+        "level": 3,
+        "title": "Access to Services",
+        "slug": "access-to-services",
+        "page": 77,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 537
+      },
+      {
+        "level": 2,
+        "title": "MODULES (AKA PACKAGES)",
+        "slug": "modules-aka-packages",
+        "page": 79,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 547
+      },
+      {
+        "level": 3,
+        "title": "Agile MODULES",
+        "slug": "agile-modules",
+        "page": 80,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 583
+      },
+      {
+        "level": 3,
+        "title": "The Pitfalls of Infrastructure Driven Packaging",
+        "slug": "the-pitfalls-of-infrastructure-driven-packaging",
+        "page": 81,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 620
+      },
+      {
+        "level": 2,
+        "title": "Modeling Paradigms",
+        "slug": "modeling-paradigms",
+        "page": 84,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 676
+      },
+      {
+        "level": 3,
+        "title": "Why the Object Paradigm Predominates",
+        "slug": "why-the-object-paradigm-predominates",
+        "page": 84,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 680
+      },
+      {
+        "level": 2,
+        "title": "Contrast",
+        "slug": "contrast",
+        "page": 85,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 706
+      },
+      {
+        "level": 3,
+        "title": "Non-objects in an Object World",
+        "slug": "non-objects-in-an-object-world",
+        "page": 85,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 718
+      },
+      {
+        "level": 3,
+        "title": "Keeping to MODEL-DRIVEN DESIGN when paradigms are being mixed",
+        "slug": "keeping-to-model-driven-design-when-paradigms-are-being-mixed",
+        "page": 86,
+        "file": "ch05-model-expressed-in-software.md",
+        "line": 748
+      }
+    ]
+  },
+  {
+    "file": "ch06-lifecycle-of-domain-object.md",
+    "title": "Chapter 6: The Lifecycle of a Domain Object",
+    "part": "Part II: Building Blocks of a Model-Driven Design",
+    "start_page": 88,
+    "end_page": 114,
+    "lines": 853,
+    "words": 11632,
+    "figures_count": 17,
+    "headings": [
+      {
+        "level": 1,
+        "title": "6. The Lifecycle of a Domain Object",
+        "slug": "6-the-lifecycle-of-a-domain-object",
+        "page": 88,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 6
+      },
+      {
+        "level": 2,
+        "title": "AGGREGATES",
+        "slug": "aggregates",
+        "page": 89,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 39
+      },
+      {
+        "level": 3,
+        "title": "Example: Purchase Order Integrity",
+        "slug": "example-purchase-order-integrity",
+        "page": 93,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 152
+      },
+      {
+        "level": 1,
+        "title": "*",
+        "slug": "",
+        "page": 93,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 161
+      },
+      {
+        "level": 3,
+        "title": "George edits his view Amanda edits her view",
+        "slug": "george-edits-his-view-amanda-edits-her-view",
+        "page": 94,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 194
+      },
+      {
+        "level": 3,
+        "title": "P.O. #0012946 Approved Limit: $1,000.00",
+        "slug": "po-0012946-approved-limit-100000",
+        "page": 94,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 209
+      },
+      {
+        "level": 3,
+        "title": "George edits his view Amanda is locked out of P.O. #0012946",
+        "slug": "george-edits-his-view-amanda-is-locked-out-of-po-0012946",
+        "page": 94,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 223
+      },
+      {
+        "level": 3,
+        "title": "George editing P.O. Amanda adds trombones; must wait on George",
+        "slug": "george-editing-po-amanda-adds-trombones-must-wait-on-george",
+        "page": 95,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 253
+      },
+      {
+        "level": 3,
+        "title": "Guitars and Trombones locked Violins locked",
+        "slug": "guitars-and-trombones-locked-violins-locked",
+        "page": 95,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 255
+      },
+      {
+        "level": 3,
+        "title": "Sam adds trombones; must wait on George",
+        "slug": "sam-adds-trombones-must-wait-on-george",
+        "page": 96,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 269
+      },
+      {
+        "level": 3,
+        "title": "002 2 Trombones @ 200 400.00",
+        "slug": "002-2-trombones-200-40000",
+        "page": 96,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 277
+      },
+      {
+        "level": 3,
+        "title": "George adds violins; must wait on Amanda (!)",
+        "slug": "george-adds-violins-must-wait-on-amanda",
+        "page": 96,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 283
+      },
+      {
+        "level": 3,
+        "title": "003 1 Violins @ 400 400.00",
+        "slug": "003-1-violins-400-40000",
+        "page": 96,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 293
+      },
+      {
+        "level": 1,
+        "title": "*",
+        "slug": "",
+        "page": 97,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 161
+      },
+      {
+        "level": 2,
+        "title": "FACTORIES",
+        "slug": "factories",
+        "page": 98,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 332
+      },
+      {
+        "level": 3,
+        "title": "Choosing FACTORIES and Their Sites",
+        "slug": "choosing-factories-and-their-sites",
+        "page": 100,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 389
+      },
+      {
+        "level": 3,
+        "title": "When a constructor is all you need",
+        "slug": "when-a-constructor-is-all-you-need",
+        "page": 102,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 448
+      },
+      {
+        "level": 3,
+        "title": "Designing the Interface",
+        "slug": "designing-the-interface",
+        "page": 102,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 480
+      },
+      {
+        "level": 3,
+        "title": "Where Does Invariant Logic Go?",
+        "slug": "where-does-invariant-logic-go",
+        "page": 103,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 500
+      },
+      {
+        "level": 3,
+        "title": "ENTITY FACTORIES Versus VALUE OBJECT FACTORIES",
+        "slug": "entity-factories-versus-value-object-factories",
+        "page": 103,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 508
+      },
+      {
+        "level": 3,
+        "title": "Reconstitution of Stored Objects",
+        "slug": "reconstitution-of-stored-objects",
+        "page": 103,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 514
+      },
+      {
+        "level": 2,
+        "title": "REPOSITORIES",
+        "slug": "repositories",
+        "page": 106,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 575
+      },
+      {
+        "level": 3,
+        "title": "Querying a REPOSITORY",
+        "slug": "querying-a-repository",
+        "page": 109,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 662
+      },
+      {
+        "level": 3,
+        "title": "Client Code Ignores REPOSITORY Implementation; Developer Does Not",
+        "slug": "client-code-ignores-repository-implementation-developer-does-not",
+        "page": 110,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 712
+      },
+      {
+        "level": 3,
+        "title": "Implementing a REPOSITORY",
+        "slug": "implementing-a-repository",
+        "page": 110,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 722
+      },
+      {
+        "level": 3,
+        "title": "Working Within Your Frameworks",
+        "slug": "working-within-your-frameworks",
+        "page": 112,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 783
+      },
+      {
+        "level": 3,
+        "title": "Relationship with FACTORIES",
+        "slug": "relationship-with-factories",
+        "page": 112,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 791
+      },
+      {
+        "level": 2,
+        "title": "Designing Objects for Relational Databases",
+        "slug": "designing-objects-for-relational-databases",
+        "page": 113,
+        "file": "ch06-lifecycle-of-domain-object.md",
+        "line": 825
+      }
+    ]
+  },
+  {
+    "file": "ch07-cargo-shipping-example.md",
+    "title": "Chapter 7: Using the Language in an Example: A Cargo Shipping System",
+    "part": "Part II: Building Blocks of a Model-Driven Design",
+    "start_page": 115,
+    "end_page": 132,
+    "lines": 579,
+    "words": 6403,
+    "figures_count": 11,
+    "headings": [
+      {
+        "level": 1,
+        "title": "7. Using the Language in an Example: A Cargo Shipping System",
+        "slug": "7-using-the-language-in-an-example-a-cargo-shipping-system",
+        "page": 115,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 6
+      },
+      {
+        "level": 3,
+        "title": "Isolating the Domain: Simplified Shipping Applications",
+        "slug": "isolating-the-domain-simplified-shipping-applications",
+        "page": 116,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 77
+      },
+      {
+        "level": 3,
+        "title": "Distinguishing ENTITIES and VALUE OBJECTS",
+        "slug": "distinguishing-entities-and-value-objects",
+        "page": 117,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 93
+      },
+      {
+        "level": 3,
+        "title": "Designing Associations in the Shipping Domain",
+        "slug": "designing-associations-in-the-shipping-domain",
+        "page": 118,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 117
+      },
+      {
+        "level": 3,
+        "title": "AGGREGATE Boundaries",
+        "slug": "aggregate-boundaries",
+        "page": 119,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 180
+      },
+      {
+        "level": 3,
+        "title": "Selecting REPOSITORIES",
+        "slug": "selecting-repositories",
+        "page": 120,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 222
+      },
+      {
+        "level": 3,
+        "title": "Sample Application Feature: Changing the Destination of a Cargo",
+        "slug": "sample-application-feature-changing-the-destination-of-a-cargo",
+        "page": 122,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 276
+      },
+      {
+        "level": 3,
+        "title": "Sample Application Feature: Repeat Business",
+        "slug": "sample-application-feature-repeat-business",
+        "page": 122,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 282
+      },
+      {
+        "level": 3,
+        "title": "FACTORIES and Constructors for Cargo",
+        "slug": "factories-and-constructors-for-cargo",
+        "page": 122,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 296
+      },
+      {
+        "level": 3,
+        "title": "Adding a Handling Event",
+        "slug": "adding-a-handling-event",
+        "page": 123,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 330
+      },
+      {
+        "level": 3,
+        "title": "Pause for Iteration: An Alternative Design of the Cargo Aggregate",
+        "slug": "pause-for-iteration-an-alternative-design-of-the-cargo-aggregate",
+        "page": 124,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 360
+      },
+      {
+        "level": 3,
+        "title": "Primitive Constructors for the Handling Event",
+        "slug": "primitive-constructors-for-the-handling-event",
+        "page": 126,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 412
+      },
+      {
+        "level": 3,
+        "title": "MODULES in the Shipping Model",
+        "slug": "modules-in-the-shipping-model",
+        "page": 126,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 430
+      },
+      {
+        "level": 3,
+        "title": "New Feature: Allocation Checking",
+        "slug": "new-feature-allocation-checking",
+        "page": 129,
+        "file": "ch07-cargo-shipping-example.md",
+        "line": 535
+      }
+    ]
+  },
+  {
+    "file": "ch08-breakthrough.md",
+    "title": "Chapter 8: Breakthrough",
+    "part": "Part III: Refactoring Toward Deeper Insight",
+    "start_page": 133,
+    "end_page": 144,
+    "lines": 362,
+    "words": 4754,
+    "figures_count": 8,
+    "headings": [
+      {
+        "level": 1,
+        "title": "Part III. Refactoring Toward Deeper Insight",
+        "slug": "part-iii-refactoring-toward-deeper-insight",
+        "page": 133,
+        "file": "ch08-breakthrough.md",
+        "line": 6
+      },
+      {
+        "level": 3,
+        "title": "Levels of Refactoring",
+        "slug": "levels-of-refactoring",
+        "page": 133,
+        "file": "ch08-breakthrough.md",
+        "line": 20
+      },
+      {
+        "level": 3,
+        "title": "Deep Models",
+        "slug": "deep-models",
+        "page": 134,
+        "file": "ch08-breakthrough.md",
+        "line": 38
+      },
+      {
+        "level": 3,
+        "title": "Deep Model – Supple Design",
+        "slug": "deep-model-supple-design",
+        "page": 134,
+        "file": "ch08-breakthrough.md",
+        "line": 54
+      },
+      {
+        "level": 3,
+        "title": "The Discovery Process",
+        "slug": "the-discovery-process",
+        "page": 135,
+        "file": "ch08-breakthrough.md",
+        "line": 66
+      },
+      {
+        "level": 1,
+        "title": "8. Breakthrough",
+        "slug": "8-breakthrough",
+        "page": 136,
+        "file": "ch08-breakthrough.md",
+        "line": 80
+      },
+      {
+        "level": 3,
+        "title": "A Decent Model, and Yet…",
+        "slug": "a-decent-model-and-yet",
+        "page": 136,
+        "file": "ch08-breakthrough.md",
+        "line": 94
+      },
+      {
+        "level": 3,
+        "title": "Adjustments to the model.",
+        "slug": "adjustments-to-the-model",
+        "page": 137,
+        "file": "ch08-breakthrough.md",
+        "line": 115
+      },
+      {
+        "level": 3,
+        "title": "The Breakthrough",
+        "slug": "the-breakthrough",
+        "page": 138,
+        "file": "ch08-breakthrough.md",
+        "line": 144
+      },
+      {
+        "level": 1,
+        "title": "+ =",
+        "slug": "",
+        "page": 139,
+        "file": "ch08-breakthrough.md",
+        "line": 169
+      },
+      {
+        "level": 1,
+        "title": "- =",
+        "slug": "",
+        "page": 139,
+        "file": "ch08-breakthrough.md",
+        "line": 184
+      },
+      {
+        "level": 1,
+        "title": "-",
+        "slug": "",
+        "page": 140,
+        "file": "ch08-breakthrough.md",
+        "line": 201
+      },
+      {
+        "level": 3,
+        "title": "A Deeper Model",
+        "slug": "a-deeper-model",
+        "page": 140,
+        "file": "ch08-breakthrough.md",
+        "line": 217
+      },
+      {
+        "level": 3,
+        "title": "A Sobering Decision",
+        "slug": "a-sobering-decision",
+        "page": 141,
+        "file": "ch08-breakthrough.md",
+        "line": 268
+      },
+      {
+        "level": 3,
+        "title": "The Payoff",
+        "slug": "the-payoff",
+        "page": 142,
+        "file": "ch08-breakthrough.md",
+        "line": 302
+      },
+      {
+        "level": 3,
+        "title": "Opportunities",
+        "slug": "opportunities",
+        "page": 142,
+        "file": "ch08-breakthrough.md",
+        "line": 308
+      },
+      {
+        "level": 3,
+        "title": "Focus on Basics",
+        "slug": "focus-on-basics",
+        "page": 142,
+        "file": "ch08-breakthrough.md",
+        "line": 314
+      },
+      {
+        "level": 3,
+        "title": "Epilogue: A Cascade of New Insights",
+        "slug": "epilogue-a-cascade-of-new-insights",
+        "page": 143,
+        "file": "ch08-breakthrough.md",
+        "line": 324
+      }
+    ]
+  },
+  {
+    "file": "ch09-making-implicit-concepts-explicit.md",
+    "title": "Chapter 9: Making Implicit Concepts Explicit",
+    "part": "Part III: Refactoring Toward Deeper Insight",
+    "start_page": 145,
+    "end_page": 169,
+    "lines": 1031,
+    "words": 9656,
+    "figures_count": 16,
+    "headings": [
+      {
+        "level": 1,
+        "title": "9. Making Implicit Concepts Explicit",
+        "slug": "9-making-implicit-concepts-explicit",
+        "page": 145,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 6
+      },
+      {
+        "level": 3,
+        "title": "Listen to Language",
+        "slug": "listen-to-language",
+        "page": 145,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 16
+      },
+      {
+        "level": 3,
+        "title": "Example: Hearing a Missing Concept in the Shipping Model",
+        "slug": "example-hearing-a-missing-concept-in-the-shipping-model",
+        "page": 145,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 28
+      },
+      {
+        "level": 3,
+        "title": "and a shipping expert (EXP).",
+        "slug": "and-a-shipping-expert-exp",
+        "page": 146,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 55
+      },
+      {
+        "level": 3,
+        "title": "Benefits of refactoring to the explicit Itinerary object:",
+        "slug": "benefits-of-refactoring-to-the-explicit-itinerary-object",
+        "page": 148,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 136
+      },
+      {
+        "level": 3,
+        "title": "Scrutinize Awkwardness",
+        "slug": "scrutinize-awkwardness",
+        "page": 148,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 150
+      },
+      {
+        "level": 3,
+        "title": "Example: Earning Interest a Hard Way",
+        "slug": "example-earning-interest-a-hard-way",
+        "page": 149,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 162
+      },
+      {
+        "level": 1,
+        "title": "*",
+        "slug": "",
+        "page": 150,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 216
+      },
+      {
+        "level": 1,
+        "title": "*",
+        "slug": "",
+        "page": 151,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 216
+      },
+      {
+        "level": 1,
+        "title": "* Accrual Generator",
+        "slug": "accrual-generator",
+        "page": 151,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 260
+      },
+      {
+        "level": 1,
+        "title": "*",
+        "slug": "",
+        "page": 151,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 216
+      },
+      {
+        "level": 1,
+        "title": "*",
+        "slug": "",
+        "page": 151,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 216
+      },
+      {
+        "level": 3,
+        "title": "Contemplate Contradictions",
+        "slug": "contemplate-contradictions",
+        "page": 152,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 334
+      },
+      {
+        "level": 3,
+        "title": "Read the Book",
+        "slug": "read-the-book",
+        "page": 153,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 348
+      },
+      {
+        "level": 3,
+        "title": "Example: Earning Interest Revisited",
+        "slug": "example-earning-interest-revisited",
+        "page": 153,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 352
+      },
+      {
+        "level": 3,
+        "title": "Try, Try Again",
+        "slug": "try-try-again",
+        "page": 154,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 396
+      },
+      {
+        "level": 2,
+        "title": "Expressing Less Obvious Categories of Concepts",
+        "slug": "expressing-less-obvious-categories-of-concepts",
+        "page": 155,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 408
+      },
+      {
+        "level": 3,
+        "title": "Explicit Constraints",
+        "slug": "explicit-constraints",
+        "page": 155,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 414
+      },
+      {
+        "level": 3,
+        "title": "Review Example: Overbooking Policy",
+        "slug": "review-example-overbooking-policy",
+        "page": 156,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 475
+      },
+      {
+        "level": 3,
+        "title": "Representing Processes as Domain Objects",
+        "slug": "representing-processes-as-domain-objects",
+        "page": 157,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 498
+      },
+      {
+        "level": 2,
+        "title": "SPECIFICATION",
+        "slug": "specification",
+        "page": 158,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 520
+      },
+      {
+        "level": 2,
+        "title": "Applying and Implementing SPECIFICATION",
+        "slug": "applying-and-implementing-specification",
+        "page": 160,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 594
+      },
+      {
+        "level": 3,
+        "title": "Validation",
+        "slug": "validation",
+        "page": 160,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 606
+      },
+      {
+        "level": 2,
+        "title": "Invoice Specification *",
+        "slug": "invoice-specification",
+        "page": 160,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 614
+      },
+      {
+        "level": 3,
+        "title": "Querying",
+        "slug": "querying",
+        "page": 161,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 663
+      },
+      {
+        "level": 3,
+        "title": "Building to Order (Generating)",
+        "slug": "building-to-order-generating",
+        "page": 165,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 819
+      },
+      {
+        "level": 3,
+        "title": "Example: Chemical Warehouse Packer",
+        "slug": "example-chemical-warehouse-packer",
+        "page": 165,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 851
+      },
+      {
+        "level": 1,
+        "title": "Container contains * Drum contains 1",
+        "slug": "container-contains-drum-contains-1",
+        "page": 166,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 861
+      },
+      {
+        "level": 1,
+        "title": "*",
+        "slug": "",
+        "page": 166,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 216
+      },
+      {
+        "level": 3,
+        "title": "Chemical Container Specification",
+        "slug": "chemical-container-specification",
+        "page": 166,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 879
+      },
+      {
+        "level": 3,
+        "title": "Container Features Contents Specification Satisfied?",
+        "slug": "container-features-contents-specification-satisfied",
+        "page": 166,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 891
+      },
+      {
+        "level": 3,
+        "title": "Clearing Development Logjams with Working Prototypes",
+        "slug": "clearing-development-logjams-with-working-prototypes",
+        "page": 168,
+        "file": "ch09-making-implicit-concepts-explicit.md",
+        "line": 969
+      }
+    ]
+  },
+  {
+    "file": "ch10-supple-design.md",
+    "title": "Chapter 10: Supple Design",
+    "part": "Part III: Refactoring Toward Deeper Insight",
+    "start_page": 170,
+    "end_page": 206,
+    "lines": 1328,
+    "words": 12753,
+    "figures_count": 19,
+    "headings": [
+      {
+        "level": 1,
+        "title": "10. Supple Design",
+        "slug": "10-supple-design",
+        "page": 170,
+        "file": "ch10-supple-design.md",
+        "line": 6
+      },
+      {
+        "level": 2,
+        "title": "INTENTION REVEALING INTERFACES",
+        "slug": "intention-revealing-interfaces",
+        "page": 172,
+        "file": "ch10-supple-design.md",
+        "line": 49
+      },
+      {
+        "level": 3,
+        "title": "Example Refactoring: Paint Mixing Application",
+        "slug": "example-refactoring-paint-mixing-application",
+        "page": 172,
+        "file": "ch10-supple-design.md",
+        "line": 69
+      },
+      {
+        "level": 2,
+        "title": "SIDE-EFFECT-FREE FUNCTIONS",
+        "slug": "side-effect-free-functions",
+        "page": 175,
+        "file": "ch10-supple-design.md",
+        "line": 156
+      },
+      {
+        "level": 3,
+        "title": "Example: Refactoring Paint Mixing Application Again",
+        "slug": "example-refactoring-paint-mixing-application-again",
+        "page": 176,
+        "file": "ch10-supple-design.md",
+        "line": 180
+      },
+      {
+        "level": 3,
+        "title": "in a new Pigment Color object representing the new color.",
+        "slug": "in-a-new-pigment-color-object-representing-the-new-color",
+        "page": 177,
+        "file": "ch10-supple-design.md",
+        "line": 238
+      },
+      {
+        "level": 2,
+        "title": "ASSERTIONS",
+        "slug": "assertions",
+        "page": 179,
+        "file": "ch10-supple-design.md",
+        "line": 288
+      },
+      {
+        "level": 3,
+        "title": "Example: Back to Paint Mixing",
+        "slug": "example-back-to-paint-mixing",
+        "page": 179,
+        "file": "ch10-supple-design.md",
+        "line": 310
+      },
+      {
+        "level": 2,
+        "title": "CONCEPTUAL CONTOURS",
+        "slug": "conceptual-contours",
+        "page": 183,
+        "file": "ch10-supple-design.md",
+        "line": 393
+      },
+      {
+        "level": 3,
+        "title": "Example: Accruals",
+        "slug": "example-accruals",
+        "page": 184,
+        "file": "ch10-supple-design.md",
+        "line": 423
+      },
+      {
+        "level": 3,
+        "title": "An Unanticipated Change",
+        "slug": "an-unanticipated-change",
+        "page": 186,
+        "file": "ch10-supple-design.md",
+        "line": 489
+      },
+      {
+        "level": 3,
+        "title": "model elements would connect naturally to the single Payment class.",
+        "slug": "model-elements-would-connect-naturally-to-the-single-payment-class",
+        "page": 186,
+        "file": "ch10-supple-design.md",
+        "line": 493
+      },
+      {
+        "level": 2,
+        "title": "STANDALONE CLASSES",
+        "slug": "standalone-classes",
+        "page": 188,
+        "file": "ch10-supple-design.md",
+        "line": 521
+      },
+      {
+        "level": 2,
+        "title": "CLOSURE OF OPERATIONS",
+        "slug": "closure-of-operations",
+        "page": 190,
+        "file": "ch10-supple-design.md",
+        "line": 559
+      },
+      {
+        "level": 3,
+        "title": "the matches into a new Collection.",
+        "slug": "the-matches-into-a-new-collection",
+        "page": 191,
+        "file": "ch10-supple-design.md",
+        "line": 587
+      },
+      {
+        "level": 3,
+        "title": "Collection containing just the elements that passed the test.",
+        "slug": "collection-containing-just-the-elements-that-passed-the-test",
+        "page": 191,
+        "file": "ch10-supple-design.md",
+        "line": 601
+      },
+      {
+        "level": 2,
+        "title": "Declarative Design",
+        "slug": "declarative-design",
+        "page": 192,
+        "file": "ch10-supple-design.md",
+        "line": 620
+      },
+      {
+        "level": 3,
+        "title": "Domain-Specific Languages",
+        "slug": "domain-specific-languages",
+        "page": 192,
+        "file": "ch10-supple-design.md",
+        "line": 646
+      },
+      {
+        "level": 3,
+        "title": "Declarative Style of Design",
+        "slug": "declarative-style-of-design",
+        "page": 193,
+        "file": "ch10-supple-design.md",
+        "line": 662
+      },
+      {
+        "level": 2,
+        "title": "Extending SPECIFICATIONS in a Declarative Style",
+        "slug": "extending-specifications-in-a-declarative-style",
+        "page": 193,
+        "file": "ch10-supple-design.md",
+        "line": 668
+      },
+      {
+        "level": 3,
+        "title": "Combining Specifications Using Logical Operators",
+        "slug": "combining-specifications-using-logical-operators",
+        "page": 193,
+        "file": "ch10-supple-design.md",
+        "line": 674
+      },
+      {
+        "level": 3,
+        "title": "<<SIDEBAR: One Alternative Implementation>>",
+        "slug": "sidebar-one-alternative-implementation",
+        "page": 196,
+        "file": "ch10-supple-design.md",
+        "line": 822
+      },
+      {
+        "level": 3,
+        "title": "<<end sidebar>>",
+        "slug": "end-sidebar",
+        "page": 197,
+        "file": "ch10-supple-design.md",
+        "line": 856
+      },
+      {
+        "level": 3,
+        "title": "Subsumption",
+        "slug": "subsumption",
+        "page": 197,
+        "file": "ch10-supple-design.md",
+        "line": 858
+      },
+      {
+        "level": 3,
+        "title": "Socrates on SPECIFICATIONS",
+        "slug": "socrates-on-specifications",
+        "page": 199,
+        "file": "ch10-supple-design.md",
+        "line": 962
+      },
+      {
+        "level": 2,
+        "title": "Carve off Subdomains",
+        "slug": "carve-off-subdomains",
+        "page": 200,
+        "file": "ch10-supple-design.md",
+        "line": 977
+      },
+      {
+        "level": 2,
+        "title": "Draw on Established Formalisms, When You Can",
+        "slug": "draw-on-established-formalisms-when-you-can",
+        "page": 200,
+        "file": "ch10-supple-design.md",
+        "line": 983
+      },
+      {
+        "level": 2,
+        "title": "Example Integrating the Patterns: Shares Math",
+        "slug": "example-integrating-the-patterns-shares-math",
+        "page": 200,
+        "file": "ch10-supple-design.md",
+        "line": 989
+      },
+      {
+        "level": 3,
+        "title": "Initial Design for Payment Distribution",
+        "slug": "initial-design-for-payment-distribution",
+        "page": 200,
+        "file": "ch10-supple-design.md",
+        "line": 993
+      },
+      {
+        "level": 3,
+        "title": "Separating Commands and Side-effect-free Functions",
+        "slug": "separating-commands-and-side-effect-free-functions",
+        "page": 201,
+        "file": "ch10-supple-design.md",
+        "line": 1045
+      },
+      {
+        "level": 3,
+        "title": "be delegated to the Share Pie.",
+        "slug": "be-delegated-to-the-share-pie",
+        "page": 202,
+        "file": "ch10-supple-design.md",
+        "line": 1112
+      },
+      {
+        "level": 3,
+        "title": "Share Pie Becomes a VALUE OBJECT: Cascade of Insights",
+        "slug": "share-pie-becomes-a-value-object-cascade-of-insights",
+        "page": 203,
+        "file": "ch10-supple-design.md",
+        "line": 1142
+      },
+      {
+        "level": 3,
+        "title": "Share Pie.",
+        "slug": "share-pie",
+        "page": 203,
+        "file": "ch10-supple-design.md",
+        "line": 1150
+      },
+      {
+        "level": 3,
+        "title": "Pies.",
+        "slug": "pies",
+        "page": 204,
+        "file": "ch10-supple-design.md",
+        "line": 1169
+      }
+    ]
+  },
+  {
+    "file": "ch11-applying-analysis-patterns.md",
+    "title": "Chapter 11: Applying Analysis Patterns",
+    "part": "Part III: Refactoring Toward Deeper Insight",
+    "start_page": 207,
+    "end_page": 217,
+    "lines": 388,
+    "words": 4508,
+    "figures_count": 11,
+    "headings": [
+      {
+        "level": 1,
+        "title": "11. Applying Analysis Patterns",
+        "slug": "11-applying-analysis-patterns",
+        "page": 207,
+        "file": "ch11-applying-analysis-patterns.md",
+        "line": 6
+      },
+      {
+        "level": 3,
+        "title": "Example: Earning Interest with Accounts",
+        "slug": "example-earning-interest-with-accounts",
+        "page": 208,
+        "file": "ch11-applying-analysis-patterns.md",
+        "line": 30
+      },
+      {
+        "level": 3,
+        "title": "Accounting Models in Analysis Patterns",
+        "slug": "accounting-models-in-analysis-patterns",
+        "page": 208,
+        "file": "ch11-applying-analysis-patterns.md",
+        "line": 54
+      },
+      {
+        "level": 3,
+        "title": "Continuing Example: Insight into the Nightly Batch",
+        "slug": "continuing-example-insight-into-the-nightly-batch",
+        "page": 212,
+        "file": "ch11-applying-analysis-patterns.md",
+        "line": 241
+      },
+      {
+        "level": 3,
+        "title": "Posting Rules",
+        "slug": "posting-rules",
+        "page": 213,
+        "file": "ch11-applying-analysis-patterns.md",
+        "line": 251
+      },
+      {
+        "level": 3,
+        "title": "Executing Posting Rules",
+        "slug": "executing-posting-rules",
+        "page": 213,
+        "file": "ch11-applying-analysis-patterns.md",
+        "line": 268
+      },
+      {
+        "level": 3,
+        "title": "Analysis Patterns Are Knowledge to Draw On",
+        "slug": "analysis-patterns-are-knowledge-to-draw-on",
+        "page": 216,
+        "file": "ch11-applying-analysis-patterns.md",
+        "line": 376
+      }
+    ]
+  },
+  {
+    "file": "ch12-relating-design-patterns.md",
+    "title": "Chapter 12: Relating Design Patterns to the Model",
+    "part": "Part III: Refactoring Toward Deeper Insight",
+    "start_page": 218,
+    "end_page": 229,
+    "lines": 291,
+    "words": 3051,
+    "figures_count": 9,
+    "headings": [
+      {
+        "level": 1,
+        "title": "12. Relating Design Patterns to the Model",
+        "slug": "12-relating-design-patterns-to-the-model",
+        "page": 218,
+        "file": "ch12-relating-design-patterns.md",
+        "line": 6
+      },
+      {
+        "level": 2,
+        "title": "STRATEGY AKA POLICY",
+        "slug": "strategy-aka-policy",
+        "page": 219,
+        "file": "ch12-relating-design-patterns.md",
+        "line": 20
+      },
+      {
+        "level": 2,
+        "title": "COMPOSITE",
+        "slug": "composite",
+        "page": 223,
+        "file": "ch12-relating-design-patterns.md",
+        "line": 111
+      },
+      {
+        "level": 3,
+        "title": "Example: Shipment Routes Made of Routes",
+        "slug": "example-shipment-routes-made-of-routes",
+        "page": 224,
+        "file": "ch12-relating-design-patterns.md",
+        "line": 144
+      },
+      {
+        "level": 2,
+        "title": "3 * *",
+        "slug": "3",
+        "page": 226,
+        "file": "ch12-relating-design-patterns.md",
+        "line": 210
+      },
+      {
+        "level": 2,
+        "title": "{ordered} *",
+        "slug": "ordered",
+        "page": 226,
+        "file": "ch12-relating-design-patterns.md",
+        "line": 218
+      },
+      {
+        "level": 2,
+        "title": "* portOperations() : List",
+        "slug": "portoperations-list",
+        "page": 227,
+        "file": "ch12-relating-design-patterns.md",
+        "line": 236
+      },
+      {
+        "level": 2,
+        "title": "{ordered} *",
+        "slug": "ordered",
+        "page": 227,
+        "file": "ch12-relating-design-patterns.md",
+        "line": 218
+      },
+      {
+        "level": 2,
+        "title": "Why Not FLYWEIGHT?",
+        "slug": "why-not-flyweight",
+        "page": 229,
+        "file": "ch12-relating-design-patterns.md",
+        "line": 283
+      }
+    ]
+  },
+  {
+    "file": "ch13-bringing-pieces-together.md",
+    "title": "Chapter 13: Bringing the Pieces Together",
+    "part": "Part III: Refactoring Toward Deeper Insight",
+    "start_page": 230,
+    "end_page": 232,
+    "lines": 98,
+    "words": 1736,
+    "figures_count": 0,
+    "headings": [
+      {
+        "level": 1,
+        "title": "13. Bringing the Pieces Together",
+        "slug": "13-bringing-the-pieces-together",
+        "page": 230,
+        "file": "ch13-bringing-pieces-together.md",
+        "line": 6
+      },
+      {
+        "level": 3,
+        "title": "Initiation",
+        "slug": "initiation",
+        "page": 230,
+        "file": "ch13-bringing-pieces-together.md",
+        "line": 14
+      },
+      {
+        "level": 3,
+        "title": "Exploration Teams",
+        "slug": "exploration-teams",
+        "page": 230,
+        "file": "ch13-bringing-pieces-together.md",
+        "line": 22
+      },
+      {
+        "level": 3,
+        "title": "Prior Art",
+        "slug": "prior-art",
+        "page": 231,
+        "file": "ch13-bringing-pieces-together.md",
+        "line": 46
+      },
+      {
+        "level": 3,
+        "title": "A Design for Developers",
+        "slug": "a-design-for-developers",
+        "page": 231,
+        "file": "ch13-bringing-pieces-together.md",
+        "line": 58
+      },
+      {
+        "level": 3,
+        "title": "Timing",
+        "slug": "timing",
+        "page": 231,
+        "file": "ch13-bringing-pieces-together.md",
+        "line": 64
+      },
+      {
+        "level": 3,
+        "title": "Crisis As Opportunity",
+        "slug": "crisis-as-opportunity",
+        "page": 232,
+        "file": "ch13-bringing-pieces-together.md",
+        "line": 88
+      }
+    ]
+  },
+  {
+    "file": "ch14-maintaining-model-integrity.md",
+    "title": "Chapter 14: Maintaining Model Integrity",
+    "part": "Part IV: Strategic Design",
+    "start_page": 233,
+    "end_page": 278,
+    "lines": 1209,
+    "words": 20697,
+    "figures_count": 12,
+    "headings": [
+      {
+        "level": 1,
+        "title": "Part IV. Strategic Design",
+        "slug": "part-iv-strategic-design",
+        "page": 233,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 6
+      },
+      {
+        "level": 1,
+        "title": "14. Maintaining Model Integrity",
+        "slug": "14-maintaining-model-integrity",
+        "page": 235,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 36
+      },
+      {
+        "level": 3,
+        "title": "Navigation Map for Model Integrity Patterns",
+        "slug": "navigation-map-for-model-integrity-patterns",
+        "page": 237,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 76
+      },
+      {
+        "level": 2,
+        "title": "BOUNDED CONTEXT",
+        "slug": "bounded-context",
+        "page": 238,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 105
+      },
+      {
+        "level": 3,
+        "title": "Example: Booking Context",
+        "slug": "example-booking-context",
+        "page": 239,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 137
+      },
+      {
+        "level": 3,
+        "title": "Recognizing Splinters Within a BOUNDED CONTEXT",
+        "slug": "recognizing-splinters-within-a-bounded-context",
+        "page": 240,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 163
+      },
+      {
+        "level": 2,
+        "title": "CONTINUOUS INTEGRATION",
+        "slug": "continuous-integration",
+        "page": 242,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 177
+      },
+      {
+        "level": 2,
+        "title": "CONTEXT MAP",
+        "slug": "context-map",
+        "page": 244,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 221
+      },
+      {
+        "level": 3,
+        "title": "Example: Two CONTEXTS in a Shipping Application",
+        "slug": "example-two-contexts-in-a-shipping-application",
+        "page": 245,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 252
+      },
+      {
+        "level": 3,
+        "title": "Routing Service is expected to give.",
+        "slug": "routing-service-is-expected-to-give",
+        "page": 246,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 330
+      },
+      {
+        "level": 3,
+        "title": "Leg.",
+        "slug": "leg",
+        "page": 247,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 360
+      },
+      {
+        "level": 3,
+        "title": "The attributes for each Node pair would be mapped as:",
+        "slug": "the-attributes-for-each-node-pair-would-be-mapped-as",
+        "page": 247,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 379
+      },
+      {
+        "level": 3,
+        "title": "into the Routing Service and check the returned Itinerary.",
+        "slug": "into-the-routing-service-and-check-the-returned-itinerary",
+        "page": 249,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 443
+      },
+      {
+        "level": 3,
+        "title": "Testing at the Context Boundaries",
+        "slug": "testing-at-the-context-boundaries",
+        "page": 249,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 449
+      },
+      {
+        "level": 3,
+        "title": "Organizing and Documenting CONTEXT MAPS",
+        "slug": "organizing-and-documenting-context-maps",
+        "page": 249,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 453
+      },
+      {
+        "level": 2,
+        "title": "Relationships Between BOUNDED CONTEXTS",
+        "slug": "relationships-between-bounded-contexts",
+        "page": 250,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 471
+      },
+      {
+        "level": 2,
+        "title": "SHARED KERNEL",
+        "slug": "shared-kernel",
+        "page": 251,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 483
+      },
+      {
+        "level": 2,
+        "title": "CUSTOMER/SUPPLIER DEVELOPMENT TEAMS",
+        "slug": "customersupplier-development-teams",
+        "page": 252,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 507
+      },
+      {
+        "level": 3,
+        "title": "Example: Yield Analysis vs. Booking",
+        "slug": "example-yield-analysis-vs-booking",
+        "page": 253,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 545
+      },
+      {
+        "level": 2,
+        "title": "CONFORMIST",
+        "slug": "conformist",
+        "page": 255,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 579
+      },
+      {
+        "level": 3,
+        "title": "<<SIDEBAR BEGIN>>",
+        "slug": "sidebar-begin",
+        "page": 256,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 599
+      },
+      {
+        "level": 3,
+        "title": "Following isn’t always bad.",
+        "slug": "following-isnt-always-bad",
+        "page": 256,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 601
+      },
+      {
+        "level": 2,
+        "title": "ANTICORRUPTION LAYER",
+        "slug": "anticorruption-layer",
+        "page": 257,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 617
+      },
+      {
+        "level": 3,
+        "title": "Designing the Interface of the ANTICORRUPTION LAYER",
+        "slug": "designing-the-interface-of-the-anticorruption-layer",
+        "page": 258,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 641
+      },
+      {
+        "level": 3,
+        "title": "Implementing the ANTICORRUPTION LAYER",
+        "slug": "implementing-the-anticorruption-layer",
+        "page": 258,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 645
+      },
+      {
+        "level": 3,
+        "title": "Example: The Legacy Shipping Booking Application",
+        "slug": "example-the-legacy-shipping-booking-application",
+        "page": 260,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 716
+      },
+      {
+        "level": 3,
+        "title": "A Cautionary Tale",
+        "slug": "a-cautionary-tale",
+        "page": 260,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 724
+      },
+      {
+        "level": 2,
+        "title": "SEPARATE WAYS",
+        "slug": "separate-ways",
+        "page": 261,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 736
+      },
+      {
+        "level": 3,
+        "title": "Example: An Insurance Project Slims Down",
+        "slug": "example-an-insurance-project-slims-down",
+        "page": 261,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 752
+      },
+      {
+        "level": 2,
+        "title": "OPEN HOST SERVICE",
+        "slug": "open-host-service",
+        "page": 263,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 776
+      },
+      {
+        "level": 2,
+        "title": "PUBLISHED LANGUAGE",
+        "slug": "published-language",
+        "page": 264,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 798
+      },
+      {
+        "level": 3,
+        "title": "A Published Language for Chemistry",
+        "slug": "a-published-language-for-chemistry",
+        "page": 265,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 828
+      },
+      {
+        "level": 2,
+        "title": "Unifying an Elephant",
+        "slug": "unifying-an-elephant",
+        "page": 266,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 852
+      },
+      {
+        "level": 3,
+        "title": "Four Contexts: No Integration",
+        "slug": "four-contexts-no-integration",
+        "page": 266,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 862
+      },
+      {
+        "level": 3,
+        "title": "Four Contexts: Minimal Integration",
+        "slug": "four-contexts-minimal-integration",
+        "page": 267,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 872
+      },
+      {
+        "level": 3,
+        "title": "One Context: Crude Integration",
+        "slug": "one-context-crude-integration",
+        "page": 267,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 887
+      },
+      {
+        "level": 3,
+        "title": "One Context: Deeper Model",
+        "slug": "one-context-deeper-model",
+        "page": 268,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 905
+      },
+      {
+        "level": 2,
+        "title": "Choosing Your Model Context Strategy",
+        "slug": "choosing-your-model-context-strategy",
+        "page": 268,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 923
+      },
+      {
+        "level": 3,
+        "title": "Transforming the Boundaries",
+        "slug": "transforming-the-boundaries",
+        "page": 269,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 935
+      },
+      {
+        "level": 3,
+        "title": "Relationships With the External Systems",
+        "slug": "relationships-with-the-external-systems",
+        "page": 270,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 985
+      },
+      {
+        "level": 3,
+        "title": "The System Under Design",
+        "slug": "the-system-under-design",
+        "page": 270,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 993
+      },
+      {
+        "level": 3,
+        "title": "Catering to Special Needs With Distinct Models",
+        "slug": "catering-to-special-needs-with-distinct-models",
+        "page": 271,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 1007
+      },
+      {
+        "level": 3,
+        "title": "Deployment",
+        "slug": "deployment",
+        "page": 271,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 1033
+      },
+      {
+        "level": 3,
+        "title": "The Tradeoff",
+        "slug": "the-tradeoff",
+        "page": 272,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 1047
+      },
+      {
+        "level": 3,
+        "title": "When Your Project Is Already Underway",
+        "slug": "when-your-project-is-already-underway",
+        "page": 272,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 1081
+      },
+      {
+        "level": 2,
+        "title": "Transformations",
+        "slug": "transformations",
+        "page": 273,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 1093
+      },
+      {
+        "level": 2,
+        "title": "OPEN HOST SERVICE PUBLISHED LANGUAGE",
+        "slug": "open-host-service-published-language",
+        "page": 278,
+        "file": "ch14-maintaining-model-integrity.md",
+        "line": 1183
+      }
+    ]
+  },
+  {
+    "file": "ch15-distillation.md",
+    "title": "Chapter 15: Distillation",
+    "part": "Part IV: Strategic Design",
+    "start_page": 279,
+    "end_page": 306,
+    "lines": 735,
+    "words": 11735,
+    "figures_count": 3,
+    "headings": [
+      {
+        "level": 1,
+        "title": "15. Distillation",
+        "slug": "15-distillation",
+        "page": 279,
+        "file": "ch15-distillation.md",
+        "line": 6
+      },
+      {
+        "level": 3,
+        "title": "Navigation Map for Strategic Distillation",
+        "slug": "navigation-map-for-strategic-distillation",
+        "page": 280,
+        "file": "ch15-distillation.md",
+        "line": 34
+      },
+      {
+        "level": 2,
+        "title": "CORE DOMAIN",
+        "slug": "core-domain",
+        "page": 281,
+        "file": "ch15-distillation.md",
+        "line": 56
+      },
+      {
+        "level": 3,
+        "title": "Choosing the CORE",
+        "slug": "choosing-the-core",
+        "page": 282,
+        "file": "ch15-distillation.md",
+        "line": 94
+      },
+      {
+        "level": 3,
+        "title": "Who Does the Work",
+        "slug": "who-does-the-work",
+        "page": 283,
+        "file": "ch15-distillation.md",
+        "line": 108
+      },
+      {
+        "level": 2,
+        "title": "GENERIC SUBDOMAINS",
+        "slug": "generic-subdomains",
+        "page": 285,
+        "file": "ch15-distillation.md",
+        "line": 148
+      },
+      {
+        "level": 3,
+        "title": "A Tale of Two Time Zones",
+        "slug": "a-tale-of-two-time-zones",
+        "page": 287,
+        "file": "ch15-distillation.md",
+        "line": 242
+      },
+      {
+        "level": 3,
+        "title": "Generic doesn’t mean reusable",
+        "slug": "generic-doesnt-mean-reusable",
+        "page": 289,
+        "file": "ch15-distillation.md",
+        "line": 286
+      },
+      {
+        "level": 3,
+        "title": "Project Risk Management",
+        "slug": "project-risk-management",
+        "page": 289,
+        "file": "ch15-distillation.md",
+        "line": 298
+      },
+      {
+        "level": 2,
+        "title": "DOMAIN VISION STATEMENT",
+        "slug": "domain-vision-statement",
+        "page": 290,
+        "file": "ch15-distillation.md",
+        "line": 314
+      },
+      {
+        "level": 2,
+        "title": "HIGHLIGHTED CORE",
+        "slug": "highlighted-core",
+        "page": 292,
+        "file": "ch15-distillation.md",
+        "line": 340
+      },
+      {
+        "level": 3,
+        "title": "Distillation Document",
+        "slug": "distillation-document",
+        "page": 292,
+        "file": "ch15-distillation.md",
+        "line": 352
+      },
+      {
+        "level": 3,
+        "title": "Flagged Core",
+        "slug": "flagged-core",
+        "page": 293,
+        "file": "ch15-distillation.md",
+        "line": 370
+      },
+      {
+        "level": 3,
+        "title": "Distillation Document as Process Tool",
+        "slug": "distillation-document-as-process-tool",
+        "page": 294,
+        "file": "ch15-distillation.md",
+        "line": 392
+      },
+      {
+        "level": 2,
+        "title": "COHESIVE MECHANISMS",
+        "slug": "cohesive-mechanisms",
+        "page": 295,
+        "file": "ch15-distillation.md",
+        "line": 410
+      },
+      {
+        "level": 3,
+        "title": "A Mechanism in an Organization Chart",
+        "slug": "a-mechanism-in-an-organization-chart",
+        "page": 295,
+        "file": "ch15-distillation.md",
+        "line": 424
+      },
+      {
+        "level": 3,
+        "title": "GENERIC SUBDOMAIN v. COHESIVE MECHANISM",
+        "slug": "generic-subdomain-v-cohesive-mechanism",
+        "page": 296,
+        "file": "ch15-distillation.md",
+        "line": 438
+      },
+      {
+        "level": 3,
+        "title": "When a mechanism is part of the CORE DOMAIN",
+        "slug": "when-a-mechanism-is-part-of-the-core-domain",
+        "page": 296,
+        "file": "ch15-distillation.md",
+        "line": 446
+      },
+      {
+        "level": 3,
+        "title": "Full Circle",
+        "slug": "full-circle",
+        "page": 297,
+        "file": "ch15-distillation.md",
+        "line": 454
+      },
+      {
+        "level": 3,
+        "title": "Organization Chart Reabsorbs Its Mechanism",
+        "slug": "organization-chart-reabsorbs-its-mechanism",
+        "page": 297,
+        "file": "ch15-distillation.md",
+        "line": 456
+      },
+      {
+        "level": 2,
+        "title": "Distilling to a Declarative Style",
+        "slug": "distilling-to-a-declarative-style",
+        "page": 297,
+        "file": "ch15-distillation.md",
+        "line": 462
+      },
+      {
+        "level": 2,
+        "title": "SEGREGATED CORE",
+        "slug": "segregated-core",
+        "page": 298,
+        "file": "ch15-distillation.md",
+        "line": 476
+      },
+      {
+        "level": 3,
+        "title": "Costs of Creating a SEGREGATED CORE",
+        "slug": "costs-of-creating-a-segregated-core",
+        "page": 298,
+        "file": "ch15-distillation.md",
+        "line": 496
+      },
+      {
+        "level": 3,
+        "title": "Evolving Team Decision",
+        "slug": "evolving-team-decision",
+        "page": 299,
+        "file": "ch15-distillation.md",
+        "line": 508
+      },
+      {
+        "level": 3,
+        "title": "Segregating the Core of a Cargo Shipping Model",
+        "slug": "segregating-the-core-of-a-cargo-shipping-model",
+        "page": 299,
+        "file": "ch15-distillation.md",
+        "line": 514
+      },
+      {
+        "level": 3,
+        "title": "Agreement are fundamental and should be explicit in the model.",
+        "slug": "agreement-are-fundamental-and-should-be-explicit-in-the-model",
+        "page": 302,
+        "file": "ch15-distillation.md",
+        "line": 623
+      },
+      {
+        "level": 2,
+        "title": "ABSTRACT CORE",
+        "slug": "abstract-core",
+        "page": 305,
+        "file": "ch15-distillation.md",
+        "line": 689
+      },
+      {
+        "level": 2,
+        "title": "Deep Models Distill",
+        "slug": "deep-models-distill",
+        "page": 306,
+        "file": "ch15-distillation.md",
+        "line": 713
+      },
+      {
+        "level": 2,
+        "title": "Choosing Refactoring Targets",
+        "slug": "choosing-refactoring-targets",
+        "page": 306,
+        "file": "ch15-distillation.md",
+        "line": 719
+      }
+    ]
+  },
+  {
+    "file": "ch16-large-scale-structure.md",
+    "title": "Chapter 16: Large-Scale Structure",
+    "part": "Part IV: Strategic Design",
+    "start_page": 307,
+    "end_page": 338,
+    "lines": 961,
+    "words": 12623,
+    "figures_count": 18,
+    "headings": [
+      {
+        "level": 1,
+        "title": "16. Large-Scale Structure",
+        "slug": "16-large-scale-structure",
+        "page": 307,
+        "file": "ch16-large-scale-structure.md",
+        "line": 6
+      },
+      {
+        "level": 2,
+        "title": "EVOLVING ORDER",
+        "slug": "evolving-order",
+        "page": 310,
+        "file": "ch16-large-scale-structure.md",
+        "line": 79
+      },
+      {
+        "level": 2,
+        "title": "SYSTEM METAPHOR",
+        "slug": "system-metaphor",
+        "page": 312,
+        "file": "ch16-large-scale-structure.md",
+        "line": 117
+      },
+      {
+        "level": 3,
+        "title": "The “Naïve Metaphor” and Why We Don’t Need It",
+        "slug": "the-nave-metaphor-and-why-we-dont-need-it",
+        "page": 313,
+        "file": "ch16-large-scale-structure.md",
+        "line": 149
+      },
+      {
+        "level": 2,
+        "title": "RESPONSIBILITY LAYERS",
+        "slug": "responsibility-layers",
+        "page": 314,
+        "file": "ch16-large-scale-structure.md",
+        "line": 161
+      },
+      {
+        "level": 3,
+        "title": "In Depth Example: Layering a Shipping System",
+        "slug": "in-depth-example-layering-a-shipping-system",
+        "page": 315,
+        "file": "ch16-large-scale-structure.md",
+        "line": 193
+      },
+      {
+        "level": 3,
+        "title": "“Operational” Responsibilities",
+        "slug": "operational-responsibilities",
+        "page": 316,
+        "file": "ch16-large-scale-structure.md",
+        "line": 246
+      },
+      {
+        "level": 3,
+        "title": "“Capability” Responsibilities",
+        "slug": "capability-responsibilities",
+        "page": 316,
+        "file": "ch16-large-scale-structure.md",
+        "line": 250
+      },
+      {
+        "level": 3,
+        "title": "“Decision Support” Responsibilities",
+        "slug": "decision-support-responsibilities",
+        "page": 318,
+        "file": "ch16-large-scale-structure.md",
+        "line": 299
+      },
+      {
+        "level": 3,
+        "title": "How Does This Structure Affect Ongoing Design?",
+        "slug": "how-does-this-structure-affect-ongoing-design",
+        "page": 319,
+        "file": "ch16-large-scale-structure.md",
+        "line": 352
+      },
+      {
+        "level": 3,
+        "title": "(HazMat) code – namely the Cargo.",
+        "slug": "hazmat-code-namely-the-cargo",
+        "page": 320,
+        "file": "ch16-large-scale-structure.md",
+        "line": 362
+      },
+      {
+        "level": 3,
+        "title": "Choosing Appropriate Layers",
+        "slug": "choosing-appropriate-layers",
+        "page": 322,
+        "file": "ch16-large-scale-structure.md",
+        "line": 472
+      },
+      {
+        "level": 3,
+        "title": "y d",
+        "slug": "y-d",
+        "page": 324,
+        "file": "ch16-large-scale-structure.md",
+        "line": 524
+      },
+      {
+        "level": 3,
+        "title": "y n",
+        "slug": "y-n",
+        "page": 325,
+        "file": "ch16-large-scale-structure.md",
+        "line": 546
+      },
+      {
+        "level": 3,
+        "title": "o y",
+        "slug": "o-y",
+        "page": 325,
+        "file": "ch16-large-scale-structure.md",
+        "line": 550
+      },
+      {
+        "level": 3,
+        "title": "tio",
+        "slug": "tio",
+        "page": 325,
+        "file": "ch16-large-scale-structure.md",
+        "line": 554
+      },
+      {
+        "level": 2,
+        "title": "KNOWLEDGE LEVEL",
+        "slug": "knowledge-level",
+        "page": 326,
+        "file": "ch16-large-scale-structure.md",
+        "line": 566
+      },
+      {
+        "level": 3,
+        "title": "Example Part 1: Employee Payroll and Pension",
+        "slug": "example-part-1-employee-payroll-and-pension",
+        "page": 326,
+        "file": "ch16-large-scale-structure.md",
+        "line": 587
+      },
+      {
+        "level": 3,
+        "title": "Example Continued: Payroll and Pension KNOWLEDGE LEVEL",
+        "slug": "example-continued-payroll-and-pension-knowledge-level",
+        "page": 331,
+        "file": "ch16-large-scale-structure.md",
+        "line": 718
+      },
+      {
+        "level": 2,
+        "title": "PLUGGABLE COMPONENT FRAMEWORK",
+        "slug": "pluggable-component-framework",
+        "page": 333,
+        "file": "ch16-large-scale-structure.md",
+        "line": 776
+      },
+      {
+        "level": 3,
+        "title": "Example: SEMATECH CIM Framework",
+        "slug": "example-sematech-cim-framework",
+        "page": 333,
+        "file": "ch16-large-scale-structure.md",
+        "line": 798
+      },
+      {
+        "level": 3,
+        "title": "Quilt, leaving the details to individual contributors.",
+        "slug": "quilt-leaving-the-details-to-individual-contributors",
+        "page": 335,
+        "file": "ch16-large-scale-structure.md",
+        "line": 860
+      },
+      {
+        "level": 3,
+        "title": "Here's how to create a panel for the Quilt:",
+        "slug": "heres-how-to-create-a-panel-for-the-quilt",
+        "page": 335,
+        "file": "ch16-large-scale-structure.md",
+        "line": 862
+      },
+      {
+        "level": 2,
+        "title": "How Restrictive Should a Structure Be?",
+        "slug": "how-restrictive-should-a-structure-be",
+        "page": 336,
+        "file": "ch16-large-scale-structure.md",
+        "line": 893
+      },
+      {
+        "level": 2,
+        "title": "Refactoring Toward a Fitting Structure",
+        "slug": "refactoring-toward-a-fitting-structure",
+        "page": 337,
+        "file": "ch16-large-scale-structure.md",
+        "line": 915
+      },
+      {
+        "level": 3,
+        "title": "Minimalism",
+        "slug": "minimalism",
+        "page": 337,
+        "file": "ch16-large-scale-structure.md",
+        "line": 923
+      },
+      {
+        "level": 3,
+        "title": "Communication and Self-Discipline",
+        "slug": "communication-and-self-discipline",
+        "page": 337,
+        "file": "ch16-large-scale-structure.md",
+        "line": 929
+      },
+      {
+        "level": 3,
+        "title": "Restructuring Yields Supple Design",
+        "slug": "restructuring-yields-supple-design",
+        "page": 337,
+        "file": "ch16-large-scale-structure.md",
+        "line": 941
+      },
+      {
+        "level": 3,
+        "title": "Distillation Lightens the Load",
+        "slug": "distillation-lightens-the-load",
+        "page": 338,
+        "file": "ch16-large-scale-structure.md",
+        "line": 955
+      }
+    ]
+  },
+  {
+    "file": "ch17-bringing-strategy-together.md",
+    "title": "Chapter 17: Bringing the Strategy Together",
+    "part": "Part IV: Strategic Design",
+    "start_page": 339,
+    "end_page": 348,
+    "lines": 267,
+    "words": 3652,
+    "figures_count": 0,
+    "headings": [
+      {
+        "level": 1,
+        "title": "17. Bringing the Strategy Together",
+        "slug": "17-bringing-the-strategy-together",
+        "page": 339,
+        "file": "ch17-bringing-strategy-together.md",
+        "line": 6
+      },
+      {
+        "level": 2,
+        "title": "Bringing Together Large-Scale Structures and BOUNDED CONTEXTS",
+        "slug": "bringing-together-large-scale-structures-and-bounded-contexts",
+        "page": 339,
+        "file": "ch17-bringing-strategy-together.md",
+        "line": 10
+      },
+      {
+        "level": 2,
+        "title": "Bringing Together Large-Scale Structures and Distillation",
+        "slug": "bringing-together-large-scale-structures-and-distillation",
+        "page": 342,
+        "file": "ch17-bringing-strategy-together.md",
+        "line": 125
+      },
+      {
+        "level": 2,
+        "title": "Assessment First",
+        "slug": "assessment-first",
+        "page": 343,
+        "file": "ch17-bringing-strategy-together.md",
+        "line": 137
+      },
+      {
+        "level": 2,
+        "title": "Who Sets the Strategy",
+        "slug": "who-sets-the-strategy",
+        "page": 344,
+        "file": "ch17-bringing-strategy-together.md",
+        "line": 157
+      },
+      {
+        "level": 3,
+        "title": "Emergent Structure from Application Development",
+        "slug": "emergent-structure-from-application-development",
+        "page": 344,
+        "file": "ch17-bringing-strategy-together.md",
+        "line": 165
+      },
+      {
+        "level": 3,
+        "title": "Customer Focused Architecture Team",
+        "slug": "customer-focused-architecture-team",
+        "page": 345,
+        "file": "ch17-bringing-strategy-together.md",
+        "line": 175
+      },
+      {
+        "level": 3,
+        "title": "What is essential for strategic design decisions to be effective?",
+        "slug": "what-is-essential-for-strategic-design-decisions-to-be-effective",
+        "page": 345,
+        "file": "ch17-bringing-strategy-together.md",
+        "line": 183
+      },
+      {
+        "level": 3,
+        "title": "The Same Goes for the Technical Frameworks",
+        "slug": "the-same-goes-for-the-technical-frameworks",
+        "page": 347,
+        "file": "ch17-bringing-strategy-together.md",
+        "line": 237
+      }
+    ]
+  },
+  {
+    "file": "18-conclusions-glossary-appendix.md",
+    "title": "Part V: Conclusions, Glossary, References & Appendix",
+    "part": "Part V: Conclusions",
+    "start_page": 349,
+    "end_page": 359,
+    "lines": 240,
+    "words": 4582,
+    "figures_count": 0,
+    "headings": [
+      {
+        "level": 1,
+        "title": "Part V. Conclusions",
+        "slug": "part-v-conclusions",
+        "page": 349,
+        "file": "18-conclusions-glossary-appendix.md",
+        "line": 6
+      },
+      {
+        "level": 1,
+        "title": "Epilogues",
+        "slug": "epilogues",
+        "page": 349,
+        "file": "18-conclusions-glossary-appendix.md",
+        "line": 8
+      },
+      {
+        "level": 1,
+        "title": "Looking Forward",
+        "slug": "looking-forward",
+        "page": 352,
+        "file": "18-conclusions-glossary-appendix.md",
+        "line": 52
+      },
+      {
+        "level": 1,
+        "title": "Glossary",
+        "slug": "glossary",
+        "page": 353,
+        "file": "18-conclusions-glossary-appendix.md",
+        "line": 64
+      },
+      {
+        "level": 1,
+        "title": "References",
+        "slug": "references",
+        "page": 356,
+        "file": "18-conclusions-glossary-appendix.md",
+        "line": 166
+      },
+      {
+        "level": 1,
+        "title": "Appendix: Use of Patterns in This Book",
+        "slug": "appendix-use-of-patterns-in-this-book",
+        "page": 358,
+        "file": "18-conclusions-glossary-appendix.md",
+        "line": 178
+      },
+      {
+        "level": 3,
+        "title": "The format for patterns used in this book:",
+        "slug": "the-format-for-patterns-used-in-this-book",
+        "page": 359,
+        "file": "18-conclusions-glossary-appendix.md",
+        "line": 208
+      },
+      {
+        "level": 2,
+        "title": "PATTERN NAME",
+        "slug": "pattern-name",
+        "page": 359,
+        "file": "18-conclusions-glossary-appendix.md",
+        "line": 210
+      }
+    ]
+  }
+]
