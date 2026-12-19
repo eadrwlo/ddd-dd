@@ -11,8 +11,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-KB_ROOT = Path("/home/user/Pulpit/My/DDD/evans-ddd-kb")
-DDD_ROOT = Path("/home/user/Pulpit/My/DDD")
+KB_ROOT = Path(__file__).resolve().parent.parent
+DDD_ROOT = KB_ROOT.parent.parent.parent
 PDF_PATH = Path("/home/user/Pulpit/My/DDD/zadania-kodowe/Evans03.pdf")
 CARDS_DIR = KB_ROOT / "cards"
 SOURCE_DIR = KB_ROOT / "source"
@@ -276,10 +276,10 @@ def main():
             print(f"[OK] Skill active at {sp}")
 
     agents_md = DDD_ROOT / "AGENTS.md"
-    if "evans-ddd-kb" not in agents_md.read_text(encoding="utf-8"):
-        errors.append("AGENTS.md does not mention evans-ddd-kb")
+    if "evans-blue-book" not in agents_md.read_text(encoding="utf-8"):
+        errors.append("AGENTS.md does not mention evans-blue-book")
     else:
-        print("[OK] AGENTS.md references evans-ddd-kb")
+        print("[OK] AGENTS.md references evans-blue-book")
 
     print(f"[OK] Mermaid blocks validated: SKILL={total_mermaid_skill}, cards={total_mermaid_cards}, source={total_mermaid_source}")
 

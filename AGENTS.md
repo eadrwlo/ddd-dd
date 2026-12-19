@@ -35,7 +35,7 @@ Zanim odpowiesz na pierwsze pytanie w nowej sesji, **zawsze przeczytaj plik [`NO
   - `/home/user/Pulpit/My/DDD/python`
   - Ewolucja kodu w kursie jest zapisana w **tagach gita** (`git tag --sort=creatordate`), a własne rozwiązania użytkownika znajdują się na dedykowanych **branchach** (`parallelization-task-my-solution-with-copilot`, `parallelization-task-final-solution-by-copilot`, `simulation-task-my-solution-brute-force`, `simulation-done-dp-analysis-and-fix`).
 - **Bank wiedzy AI-first z *Blue Booka* Erica Evansa (Skill `evans-blue-book`):**
-  - `/home/user/Pulpit/My/DDD/evans-ddd-kb/` (wyeksponowany również jako skill w `.agents/skills/evans-blue-book`)
+  - `/home/user/Pulpit/My/DDD/.agents/skills/evans-blue-book/`
   - **Zawsze używaj tego 3-warstwowego banku wiedzy zamiast czytać surowy PDF książki Evansa!** Nawiguj progresywnie: `SKILL.md` (router sygnałów i katalog) $\rightarrow$ `cards/*.md` (karty decyzyjne wzorców, heurystyk i studiów przypadków) $\rightarrow$ `source/*.md` (bezstratny tekst rozdziałów ze znacznikami stron `p. 1–359` i diagramami Mermaid).
 - **Książki referencyjne poza katalogiem DDD:**
   - `/home/user/Pulpit/Books/The Algorithm Design Manual/skienathealgorithmdesignmanual.pdf` (Steven S. Skiena)

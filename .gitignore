@@ -20,11 +20,8 @@
 !/Moduł*/POWTORKA_*.md
 !/Moduł*/*.svg
 
-# Skille agentów AI (.agents, łącznie ze względnym symlinkiem do evans-ddd-kb)
+# Skille agentów AI (.agents, w tym bank wiedzy evans-blue-book)
 !/.agents/**
-
-# Bank wiedzy Eric Evans Blue Book (skill evans-blue-book)
-!/evans-ddd-kb/**
 
 # Wyklucz artefakty tymczasowe wewnątrz odblokowanych katalogów
 __pycache__/

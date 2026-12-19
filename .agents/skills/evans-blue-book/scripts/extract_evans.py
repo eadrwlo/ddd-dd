@@ -19,7 +19,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 PDF_PATH = Path("/home/user/Pulpit/My/DDD/zadania-kodowe/Evans03.pdf")
-KB_ROOT = Path("/home/user/Pulpit/My/DDD/evans-ddd-kb")
+KB_ROOT = Path(__file__).resolve().parent.parent
 SOURCE_DIR = KB_ROOT / "source"
 INDEX_DIR = KB_ROOT / "index"
 

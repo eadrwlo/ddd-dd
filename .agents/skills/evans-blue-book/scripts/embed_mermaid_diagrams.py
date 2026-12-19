@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-SOURCE_DIR = Path("/home/user/Pulpit/My/DDD/evans-ddd-kb/source")
+SOURCE_DIR = Path(__file__).resolve().parent.parent / "source"
 
 # Mapping: (filename, anchor_substring) -> mermaid_code_body
 DIAGRAMS: list[tuple[str, str, str]] = [

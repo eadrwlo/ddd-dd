@@ -292,7 +292,7 @@ Stoją za tym trzy konkretne powody architektoniczne:
 
 ## 6. Most do Evansa (*Blue Book*)
 
-Kluczowe odniesienia z banku wiedzy `evans-blue-book` ([02-tactical-building-blocks.md](file:///home/user/Pulpit/My/DDD/evans-ddd-kb/cards/02-tactical-building-blocks.md)):
+Kluczowe odniesienia z banku wiedzy `evans-blue-book` ([02-tactical-building-blocks.md](file:///home/user/Pulpit/My/DDD/.agents/skills/evans-blue-book/cards/02-tactical-building-blocks.md)):
 
 - **`AGGREGATES` `[p. 89–97]`**: Agregat definiuje się przez **wspólne niezmienniki** chronione na granicy transakcji, a nie przez samą strukturę relacji. Wewnątrz granicy niezmienniki muszą być spełnione natychmiastowo przy każdym `COMMIT`; między różnymi agregatami dopuszczalna jest spójność ostateczna (`[p. 91–93]`).
 - **Rozdzielanie ze względu na kontencję (`[p. 120]`)**: W studium *Cargo Shipping* `HandlingEvent` został wydzielony jako osobny `Aggregate Root` poza `Cargo`, aby rejestracja zdarzeń ze skanerów nie blokowała głównego agregatu. To ten sam mechanizm, który w schemacie szkoły oddziela `SystemUser` i `Group` od `SchoolSeats`.

@@ -14,7 +14,7 @@ description: >-
 
 # Eric Evans — *Domain-Driven Design* (`evans-ddd-kb` AI Router)
 
-Kanoniczna ścieżka bazy wiedzy: `/home/user/Pulpit/My/DDD/evans-ddd-kb/`
+Kanoniczna ścieżka bazy wiedzy: `/home/user/Pulpit/My/DDD/.agents/skills/evans-blue-book/`
 
 ## Protokół Nawigacji Progresywnej dla Agenta LLM (Budżet Tokenów!)
 

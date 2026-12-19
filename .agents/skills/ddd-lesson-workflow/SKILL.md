@@ -1,6 +1,6 @@
 ---
 name: ddd-lesson-workflow
-description: Kompleksowy proces przechodzenia lekcji kursu Domain Drivers zintegrowany z bankiem wiedzy evans-blue-book: (1) analiza transkrypcji, slajdów, tagów gita i kart decyzyjnych Evansa, (2) 5 punktów kluczowych przed obejrzeniem ("na co zwrócić uwagę"), (3) przygotowanie i rygorystyczne review quizu przez subagenta w tle podczas oglądania lekcji (wyrównanie długości A/B/C/D, losowy rozkład poprawnych liter, dystraktory oparte na realnych pułapkach z evans-ddd-kb), (4) przeprowadzenie quizu 1 pytanie na turę z deep-dive'ami w kodzie Pythona i Blue Booku, (5) wygenerowanie notatki w tle przez subagenta (ddd-lesson-notes).
+description: Kompleksowy proces przechodzenia lekcji kursu Domain Drivers zintegrowany z bankiem wiedzy evans-blue-book: (1) analiza transkrypcji, slajdów, tagów gita i kart decyzyjnych Evansa, (2) 5 punktów kluczowych przed obejrzeniem ("na co zwrócić uwagę"), (3) przygotowanie i rygorystyczne review quizu przez subagenta w tle podczas oglądania lekcji (wyrównanie długości A/B/C/D, losowy rozkład poprawnych liter, dystraktory oparte na realnych pułapkach z evans-blue-book), (4) przeprowadzenie quizu 1 pytanie na turę z deep-dive'ami w kodzie Pythona i Blue Booku, (5) wygenerowanie notatki w tle przez subagenta (ddd-lesson-notes).
 ---
 
 # Skill: Proces przechodzenia lekcji Domain Drivers (`ddd-lesson-workflow`)
@@ -20,8 +20,8 @@ Zanim sformułujesz wskazówki lub pytania do lekcji `MxxLyy`:
    *(Pamiętaj: nigdy nie używaj `read_file` bezpośrednio na wielomegabajtowych plikach PDF! Jeśli na slajdach są kluczowe diagramy lub zrzuty ekranu bez tekstu, wyrenderuj wybrane strony przez `pdftoppm -png -r 80 -f <od> -l <do> "ścieżka.pdf" /tmp/slide` i obejrzyj pojedyncze pliki `.png`).*
 3. **Sprawdź powiązane tagi w repozytorium Pythona (`/home/user/Pulpit/My/DDD/python`):**
    - Jeśli na slajdach pojawia się `git checkout <tag>`, podejrzyj odpowiedni kod w Pythonie nieinwazyjnie za pomocą `git -C /home/user/Pulpit/My/DDD/python show <tag>:ścieżka/do/pliku.py` (nigdy nie przełączaj brancha użytkownika!).
-4. **Skonfrontuj pojęcia z *Blue Bookiem* przez skill [`evans-blue-book`](../evans-blue-book/SKILL.md) (`/home/user/Pulpit/My/DDD/evans-ddd-kb/`):**
-   - Zeskanuj tabele sygnałów w [`evans-blue-book/SKILL.md`](../evans-blue-book/SKILL.md) i wczytaj odpowiednią kartę Warstwy 2 (`evans-ddd-kb/cards/00..06-*.md`), zwracając szczególną uwagę na pola **`Domain Drivers Bridge`**, **`Not this if`** oraz **`Pitfalls`**.
+4. **Skonfrontuj pojęcia z *Blue Bookiem* przez skill [`evans-blue-book`](../evans-blue-book/SKILL.md) (`/home/user/Pulpit/My/DDD/.agents/skills/evans-blue-book/`):**
+   - Zeskanuj tabele sygnałów w [`evans-blue-book/SKILL.md`](../evans-blue-book/SKILL.md) i wczytaj odpowiednią kartę Warstwy 2 (`.agents/skills/evans-blue-book/cards/00..06-*.md`), zwracając szczególną uwagę na pola **`Domain Drivers Bridge`**, **`Not this if`** oraz **`Pitfalls`**.
    - Sprawdź, gdzie autorzy kursu mówią dokładnie językiem Erica Evansa (wraz z numerami stron `[p. XX]`), a gdzie doprecyzowują lub odczarowują mity społeczności. **Nigdy nie wczytuj surowego PDF-a książki Evansa!**
 
 ---
@@ -29,7 +29,7 @@ Zanim sformułujesz wskazówki lub pytania do lekcji `MxxLyy`:
 ## Etap 1: 5 punktów kluczowych przed obejrzeniem („Na co zwrócić uwagę”)
 
 Gdy użytkownik zaczyna nową lekcję (lub prosi o punkty kluczowe przed obejrzeniem):
-1. Przedstaw **5 konkretnych, dobrze ustrukturyzowanych punktów**, które nakierują uwagę użytkownika na najważniejsze koncepcje, kontrasty architektoniczne, scenki dialogowe (np. Marian vs Brajan vs Domain Drivers), powiązane klasy/tagi w repozytorium `SmartSchedule` oraz — gdy pasuje tematycznie — zwięzłe zakotwiczenie w *Blue Booku* Evansa (`[p. XX]` z kart `evans-ddd-kb/cards/`).
+1. Przedstaw **5 konkretnych, dobrze ustrukturyzowanych punktów**, które nakierują uwagę użytkownika na najważniejsze koncepcje, kontrasty architektoniczne, scenki dialogowe (np. Marian vs Brajan vs Domain Drivers), powiązane klasy/tagi w repozytorium `SmartSchedule` oraz — gdy pasuje tematycznie — zwięzłe zakotwiczenie w *Blue Booku* Evansa (`[p. XX]` z kart `.agents/skills/evans-blue-book/cards/`).
 2. **Brak spoilerów do zadań warsztatowych:** Jeśli w lekcji znajduje się zadanie do samodzielnego rozwiązania przez kursanta, nie zdradzaj gotowej odpowiedzi z dalszych slajdów.
 3. **Natychmiastowe uruchomienie Etapu 2 w tle:** W tej samej turze, w której wysyłasz użytkownikowi 5 punktów kluczowych, uruchom w tle subagenta przygotowującego i recenzującego quiz (`Etap 2`), ponieważ użytkownik idzie teraz oglądać odcinek i subagent ma czas na dokładne dopracowanie pytań!
 
@@ -58,7 +58,7 @@ Gdy użytkownik zaczyna nową lekcję (lub prosi o punkty kluczowe przed obejrze
    - **ZAKAZ** używania w błędnych opcjach oczywistych absurdów (np. *„całkowity zakaz pisania testów”*, *„transakcja 2PC między trzema bazami”*, *„ORM jest zawsze zakazany w DDD”*, *„użycie słowa kluczowego class jest zabronione”*).
    - Każdy z 3 błędnych wariantów musi reprezentować **realną, kuszącą pułapkę myślową**, np.:
      - powszechny dogmat ze społeczności (np. bezrefleksyjne stosowanie wzorców taktycznych DDD lub Clean Architecture tam, gdzie lekcja pokazuje ich nieadekwatność),
-     - autentyczne anty-sygnały (**`Not this if`**) i pułapki (**`Pitfalls`**) wyciągnięte z kart [`evans-blue-book`](../evans-blue-book/SKILL.md) (`evans-ddd-kb/cards/*.md`), ale **przełożone na domenę i pojęcia z aktualnej lekcji** (np. mylenie granicy spójności z wygodą nawigacji obiektowej czy rozmiarem kolekcji),
+     - autentyczne anty-sygnały (**`Not this if`**) i pułapki (**`Pitfalls`**) wyciągnięte z kart [`evans-blue-book`](../evans-blue-book/SKILL.md) (`.agents/skills/evans-blue-book/cards/*.md`), ale **przełożone na domenę i pojęcia z aktualnej lekcji** (np. mylenie granicy spójności z wygodą nawigacji obiektowej czy rozmiarem kolekcji),
      - odwrócenie przyczyny i skutku w heurystyce z lekcji,
      - zastosowanie poprawnej reguły z *innej* klasy problemu (np. reguły z *Rywalizacji o zasoby* zastosowanej do *Transformaty* lub *Integracji*).
 4. **Procedura dwukrokowego *Red-Teamingu* wewnątrz subagenta:**

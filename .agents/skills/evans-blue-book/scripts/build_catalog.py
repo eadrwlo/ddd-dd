@@ -9,7 +9,7 @@ import json
 import re
 from pathlib import Path
 
-KB_ROOT = Path("/home/user/Pulpit/My/DDD/evans-ddd-kb")
+KB_ROOT = Path(__file__).resolve().parent.parent
 CARDS_DIR = KB_ROOT / "cards"
 SOURCE_DIR = KB_ROOT / "source"
 INDEX_DIR = KB_ROOT / "index"
